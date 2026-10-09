@@ -1377,7 +1377,7 @@
       <button class="tab-btn" data-board="agenda"><span class="dot"></span><span data-i18n="nav.agenda">Agenda</span></button>
       <button class="tab-btn" data-board="prio"><span class="dot"></span><span data-i18n="nav.prio">Prio Board</span></button>
       <button class="tab-btn" data-board="mytask"><span class="dot"></span><span data-i18n="nav.mytask">MyTask Board</span></button>
-      <button class="tab-btn" data-board="team"><span class="dot"></span><span data-i18n="nav.team">Team Task Board</span><span class="wip-emoji" aria-hidden="true">🚧</span></button>
+      <button class="tab-btn" data-board="team"><span class="dot"></span><span data-i18n="nav.team">Team Task Board</span></button>
     </nav>
   </div>
 </div>
@@ -1437,7 +1437,6 @@
         <div class="lookup-cell" data-board="team">
           <span class="big-num">04</span>
           <span class="tag">TEAM TASK BOARD</span>
-          <span class="wip-badge" data-i18n="wip.badge">🚧 In Bearbeitung</span>
           <h3 data-i18n="ov.team.h3">Für das Tagesgeschäft im Team</h3>
           <p data-i18n="ov.team.p">Die vielen kleinen, konkreten Aufgaben, die im Alltag einer Abteilung anfallen — Bugfixes, Setups, wiederkehrende Routine-Checks. Meist in Stunden bis wenigen Tagen erledigt, klar einem Teammitglied zugewiesen.</p>
           <div class="example" data-i18n="ov.team.ex">"Bug in Zahlungsformular fixen"</div>
@@ -2459,7 +2458,7 @@
         </svg>
       </div>
       <div>
-        <h2>Team Task Board <span class="wip-badge" data-i18n="wip.badge">🚧 In Bearbeitung</span></h2>
+        <h2>Team Task Board</h2>
         <p data-i18n="team.tagline">Das operative Tagesgeschäft eines Teams — die vielen kleinen Aufgaben im Alltag.</p>
       </div>
     </div>
@@ -3147,15 +3146,15 @@
         <span class="crumb" data-i18n="rules.loc1">Glocken-Symbol oben links in der Sidebar</span>
       </div>
       <div class="path" style="margin-top:8px;">
-        <span class="crumb">💬 ZUGEWIESENE KOMMENTARE</span>→
+        <span class="crumb" data-i18n="rules.crumb.assigned">💬 ZUGEWIESENE KOMMENTARE</span>→
         <span class="crumb" data-i18n="rules.loc2">Home → "Zugewiesene Kommentare"</span>
       </div>
       <div class="path" style="margin-top:8px;">
-        <span class="crumb">@ ERWÄHNEN</span>→
+        <span class="crumb" data-i18n="rules.crumb.mention">@ ERWÄHNEN</span>→
         <span class="crumb" data-i18n="rules.loc3">Im Kommentar @ tippen und den Namen auswählen</span>
       </div>
       <div class="path" style="margin-top:8px;">
-        <span class="crumb">👁 BEOBACHTEN</span>→
+        <span class="crumb" data-i18n="rules.crumb.watch">👁 BEOBACHTEN</span>→
         <span class="crumb" data-i18n="rules.loc4">Im geöffneten Task das Watcher-Symbol</span>
       </div>
     </div>
@@ -3203,39 +3202,39 @@
     <div id="p2lHub" class="p2l-hub-grid">
       <div class="p2l-game-card" data-game="board" style="--p2l-c:#5B6470;">
         <div class="p2l-game-icon">🗂️<span class="p2l-medal" data-medal="board"></span></div>
-        <h4>Welches Board?</h4>
-        <p>Ordne 10 Beispiel-Aufgaben dem richtigen Board zu — aus einem Pool von 50 Fragen.</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.board.h">Welches Board?</h4>
+        <p data-i18n="p2l.g.board.p">Ordne 10 Beispiel-Aufgaben dem richtigen Board zu — aus einem Pool von 50 Fragen.</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
       <div class="p2l-game-card" data-game="ee" style="--p2l-c:#16A34A;">
         <div class="p2l-game-icon">🎯<span class="p2l-medal" data-medal="ee"></span></div>
-        <h4>Gutes oder schlechtes EE?</h4>
-        <p>10 von 50 Titel + EE-Paaren — erkennst du, was ein starkes Erwartetes Ergebnis ausmacht?</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.ee.h">Gutes oder schlechtes EE?</h4>
+        <p data-i18n="p2l.g.ee.p">10 von 50 Titel + EE-Paaren — erkennst du, was ein starkes Erwartetes Ergebnis ausmacht?</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
       <div class="p2l-game-card" data-game="status" style="--p2l-c:#7C3AED;">
         <div class="p2l-game-icon">🔍<span class="p2l-medal" data-medal="status"></span></div>
-        <h4>Status-Detektiv</h4>
-        <p>10 von 50 Situationen — welcher Status passt: to do, in progress, blocked, on hold, done oder closed?</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.status.h">Status-Detektiv</h4>
+        <p data-i18n="p2l.g.status.p">10 von 50 Situationen — welcher Status passt: to do, in progress, blocked, on hold, done oder closed?</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
       <div class="p2l-game-card" data-game="donts" style="--p2l-c:#B42318;">
         <div class="p2l-game-icon">🚫<span class="p2l-medal" data-medal="donts"></span></div>
-        <h4>Don't-Jäger</h4>
-        <p>10 von 50 Situationen, die gegen eine Board-Regel verstoßen — welches Board betrifft es?</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.donts.h">Don't-Jäger</h4>
+        <p data-i18n="p2l.g.donts.p">10 von 50 Situationen, die gegen eine Board-Regel verstoßen — welches Board betrifft es?</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
       <div class="p2l-game-card" data-game="prioplan" style="--p2l-c:#EA580C;">
         <div class="p2l-game-icon">🧩<span class="p2l-medal" data-medal="prioplan"></span></div>
-        <h4>PRIO PLAN Quiz</h4>
-        <p>10 von 50 Runden rund um die PRIO-PLAN-Werte von Prio Board und Team Task Board.</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.prioplan.h">PRIO PLAN Quiz</h4>
+        <p data-i18n="p2l.g.prioplan.p">10 von 50 Runden rund um die PRIO-PLAN-Werte von Prio Board und Team Task Board.</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
       <div class="p2l-game-card" data-game="delegate" style="--p2l-c:#2563EB;">
         <div class="p2l-game-icon">🤝<span class="p2l-medal" data-medal="delegate"></span></div>
-        <h4>Mini Task oder DELTA-Task?</h4>
-        <p>10 von 50 Situationen — wie delegierst du richtig: Mini Task, Subtask an der Prio-Karte oder Task im eigenen MyTask Board?</p>
-        <div class="p2l-play-cta">Spielen →</div>
+        <h4 data-i18n="p2l.g.delegate.h">Mini Task oder DELTA-Task?</h4>
+        <p data-i18n="p2l.g.delegate.p">10 von 50 Situationen — wie delegierst du richtig: Mini Task, Subtask an der Prio-Karte oder Task im eigenen MyTask Board?</p>
+        <div class="p2l-play-cta" data-i18n="p2l.play">Spielen →</div>
       </div>
     </div>
 
@@ -3267,7 +3266,7 @@
 
 <footer>
   <span data-i18n="footer.line">ClickUp Board-Guide · interne Referenz · nur Beschreibung, keine Steuerung von ClickUp</span>
-  <span class="footer-version" data-i18n="footer.version">Version 0.7 · Zuletzt aktualisiert: 16. August 2026</span>
+  <span class="footer-version" data-i18n="footer.version">Version 1.0 · Zuletzt aktualisiert: 9. Oktober 2026</span>
 </footer>
 
 <script>
@@ -3275,7 +3274,7 @@
   const panels = document.querySelectorAll('.board-panel');
   const navButtons = document.querySelectorAll('.tab-btn');
   const DEV_MODE = location.hash === '#dev';
-  const LOCKED_BOARDS = DEV_MODE ? [] : ['team'];
+  const LOCKED_BOARDS = DEV_MODE ? [] : [];
 
   function activate(board){
     panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + board));
@@ -3527,7 +3526,7 @@ const I18N = {
   "field.subtasks": "Subtasks",
   "field.titel": "Titel",
   "footer.line": "ClickUp Board-Guide · interne Referenz · nur Beschreibung, keine Steuerung von ClickUp",
-  "footer.version": "Version 0.7 · Zuletzt aktualisiert: 16. August 2026",
+  "footer.version": "Version 1.0 · Zuletzt aktualisiert: 9. Oktober 2026",
   "inout.no": "✕ GEHÖRT NICHT REIN",
   "inout.yes": "✓ GEHÖRT REIN",
   "mytask.01.ex": "\"Vertrag von X unterschreiben lassen\"",
@@ -3626,6 +3625,36 @@ const I18N = {
   "nav.play2learn": "Play 2 Learn",
   "play2learn.h2": "Play 2 Learn",
   "play2learn.tagline": "Die Board-Regeln spielerisch lernen, statt nur zu lesen — 6 Quizze mit je 50 Fragen, 10 zufällige Runden pro Durchgang.",
+  "p2l.back": "← Zurück zur Spielauswahl",
+  "p2l.g.board.h": "Welches Board?",
+  "p2l.g.board.p": "Ordne 10 Beispiel-Aufgaben dem richtigen Board zu — aus einem Pool von 50 Fragen.",
+  "p2l.g.delegate.h": "Mini Task oder DELTA-Task?",
+  "p2l.g.delegate.p": "10 von 50 Situationen — wie delegierst du richtig: Mini Task, Subtask an der Prio-Karte oder Task im eigenen MyTask Board?",
+  "p2l.g.donts.h": "Don't-Jäger",
+  "p2l.g.donts.p": "10 von 50 Situationen, die gegen eine Board-Regel verstoßen — welches Board betrifft es?",
+  "p2l.g.ee.h": "Gutes oder schlechtes EE?",
+  "p2l.g.ee.p": "10 von 50 Titel + EE-Paaren — erkennst du, was ein starkes Erwartetes Ergebnis ausmacht?",
+  "p2l.g.prioplan.h": "PRIO PLAN Quiz",
+  "p2l.g.prioplan.p": "10 von 50 Runden rund um die PRIO-PLAN-Werte von Prio Board und Team Task Board.",
+  "p2l.g.status.h": "Status-Detektiv",
+  "p2l.g.status.p": "10 von 50 Situationen — welcher Status passt: to do, in progress, blocked, on hold, done oder closed?",
+  "p2l.master": "🏆 <b>Gold Member!</b> Du hast in allen {t} Spielen die Gold-Medaille (0 Fehler in einer Runde) geholt.",
+  "p2l.medal.all": "🏆 0 Fehler — Gold-Medaille geholt! Und damit hast du jetzt in allen {t} Spielen Gold: Gold Member / MASTER!",
+  "p2l.medal.have": "🥇 0 Fehler — diese Gold-Medaille hast du schon. Stark gespielt!",
+  "p2l.medal.one": "🥇 0 Fehler — Gold-Medaille für dieses Spiel geholt!",
+  "p2l.next": "Weiter →",
+  "p2l.play": "Spielen →",
+  "p2l.progress": "Frage {n}/{total} · Punkte: {s}",
+  "p2l.progress.done": ".",
+  "p2l.progress.line": "🥇 {g}/{t} Gold-Medaillen",
+  "p2l.progress.more": " — spiel eine Runde ohne Fehler, um eine Medaille zu holen.",
+  "p2l.res.again": "Zeit für eine Wiederholung — schau dir die passende Board-Seite noch mal an.",
+  "p2l.res.perfect": "Perfekt! Du kennst die Regeln in- und auswendig.",
+  "p2l.res.start": "Guter Start — ein Blick zurück in den Guide lohnt sich.",
+  "p2l.res.strong": "Stark! Nur Kleinigkeiten fehlen noch.",
+  "p2l.retry": "Nochmal spielen",
+  "p2l.seeresult": "Ergebnis ansehen →",
+  "p2l.tohub": "Zurück zur Spielauswahl",
   "nofields": "Keine eigenen Pflichtfelder. Es reichen die ClickUp-Standardfelder — Assignee, Fälligkeitsdatum, Priorität.",
   "ov.agenda.h3": "Für Themen, die wir besprechen müssen",
   "ov.agenda.p": "Der Ort für alles, was zwei Personen oder ein Team gemeinsam klären müssen — im 1-2-1, im Team-Meeting oder in der Quartalsplanung. Hier sammelt man Themen, bevor man sie im Termin klärt, und hält fest, wenn sie geklärt sind.",
@@ -3705,6 +3734,9 @@ const I18N = {
   "rules.g.inbox": "Die zentrale Benachrichtigungs-Ablage in ClickUp — wird jeden Tag auf null gebracht.",
   "rules.loc3": "Im Kommentar @ tippen und den Namen auswählen",
   "rules.loc4": "Im geöffneten Task das Watcher-Symbol",
+  "rules.crumb.assigned": "💬 ZUGEWIESENE KOMMENTARE",
+  "rules.crumb.mention": "@ ERWÄHNEN",
+  "rules.crumb.watch": "👁 BEOBACHTEN",
   "rules.donts.1": "Die Inbox über Tage ungelesen lassen",
   "rules.donts.2": "Eine Rückfrage länger als 24 Stunden unbeantwortet lassen",
   "rules.donts.3": "Einen Mini Task nur lesen, statt ihn zu erledigen und als erledigt zu markieren",
@@ -4200,7 +4232,7 @@ const I18N = {
   "field.subtasks": "Subtasks",
   "field.titel": "Title",
   "footer.line": "ClickUp Board Guide · internal reference · description only, not a ClickUp control tool",
-  "footer.version": "Version 0.7 · Last updated: August 16, 2026",
+  "footer.version": "Version 1.0 · Last updated: October 9, 2026",
   "inout.no": "✕ DOESN'T BELONG HERE",
   "inout.yes": "✓ BELONGS HERE",
   "mytask.01.ex": "\"Get contract from X signed\"",
@@ -4299,6 +4331,36 @@ const I18N = {
   "nav.play2learn": "Play 2 Learn",
   "play2learn.h2": "Play 2 Learn",
   "play2learn.tagline": "Learn the board rules by playing instead of just reading — 6 quizzes with 50 questions each, 10 random rounds per run.",
+  "p2l.back": "← Back to game selection",
+  "p2l.g.board.h": "Which board?",
+  "p2l.g.board.p": "Sort 10 example tasks into the right board — from a pool of 50 questions.",
+  "p2l.g.delegate.h": "Mini task or DELTA task?",
+  "p2l.g.delegate.p": "10 of 50 situations — how do you delegate correctly: mini task, subtask on the Prio card, or a task in your own MyTask Board?",
+  "p2l.g.donts.h": "Don't hunter",
+  "p2l.g.donts.p": "10 of 50 situations that break a board rule — which board does it concern?",
+  "p2l.g.ee.h": "Good or bad EE?",
+  "p2l.g.ee.p": "10 of 50 title + EE pairs — can you tell what makes a strong expected result?",
+  "p2l.g.prioplan.h": "PRIO PLAN quiz",
+  "p2l.g.prioplan.p": "10 of 50 rounds on the PRIO PLAN values of the Prio Board and the Team Task Board.",
+  "p2l.g.status.h": "Status detective",
+  "p2l.g.status.p": "10 of 50 situations — which status fits: to do, in progress, blocked, on hold, done or closed?",
+  "p2l.master": "🏆 <b>Gold Member!</b> You've won the gold medal in all {t} games (0 mistakes in a round).",
+  "p2l.medal.all": "🏆 0 mistakes — gold medal won! That makes gold in all {t} games: Gold Member / MASTER!",
+  "p2l.medal.have": "🥇 0 mistakes — you already have this gold medal. Well played!",
+  "p2l.medal.one": "🥇 0 mistakes — gold medal for this game won!",
+  "p2l.next": "Next →",
+  "p2l.play": "Play →",
+  "p2l.progress": "Question {n}/{total} · Points: {s}",
+  "p2l.progress.done": ".",
+  "p2l.progress.line": "🥇 {g}/{t} gold medals",
+  "p2l.progress.more": " — play a round with no mistakes to win a medal.",
+  "p2l.res.again": "Time for a refresher — take another look at the matching board page.",
+  "p2l.res.perfect": "Perfect! You know the rules inside out.",
+  "p2l.res.start": "A good start — a look back in the guide is worthwhile.",
+  "p2l.res.strong": "Strong! Only small things are missing.",
+  "p2l.retry": "Play again",
+  "p2l.seeresult": "See result →",
+  "p2l.tohub": "Back to game selection",
   "nofields": "No dedicated required fields. The standard ClickUp fields are enough — assignee, due date, priority.",
   "ov.agenda.h3": "For topics we need to discuss",
   "ov.agenda.p": "The place for everything two people or a team need to work out together — in a 1-on-1, a team meeting, or quarterly planning. This is where topics get collected before the meeting, and marked as resolved once they are.",
@@ -4378,6 +4440,9 @@ const I18N = {
   "rules.g.inbox": "ClickUp's central notification tray — cleared to zero every day.",
   "rules.loc3": "Type @ in a comment and pick the name",
   "rules.loc4": "The watcher icon in the open task",
+  "rules.crumb.assigned": "💬 ASSIGNED COMMENTS",
+  "rules.crumb.mention": "@ MENTION",
+  "rules.crumb.watch": "👁 WATCH",
   "rules.donts.1": "Leaving the Inbox unread for days",
   "rules.donts.2": "Leaving a question unanswered for more than 24 hours",
   "rules.donts.3": "Just reading a mini task instead of doing it and marking it resolved",
@@ -7956,6 +8021,672 @@ const I18N = {
   }
 };
 
+  const P2L_EN = {
+ "Ad-hoc-Themen gehören nicht ins Meeting — Agenda." : "Ad-hoc topics don't belong in the meeting — Agenda.",
+ "Aktiv in Bearbeitung — „in progress“." : "Actively being worked on — “in progress”.",
+ "Aktive Verfolgung einer laufenden Aufgabe — „in progress“." : "Actively following a running task — “in progress”.",
+ "Alles Zugewiesene muss verlinkt werden — MyTask Board." : "Everything assigned to you has to be linked — MyTask Board.",
+ "Anders als Quartal/Monat ist das Weekly nur ein Update, kein bindendes Ziel." : "Unlike the quarter/month, the Weekly is just an update, not a binding goal.",
+ "Arbeit hat begonnen — „in progress“." : "Work has started — “in progress”.",
+ "Assignee ist außerhalb vom Backlog Pflicht — Team Task Board." : "An assignee is mandatory outside the Backlog — Team Task Board.",
+ "Auch Manager müssen alles verlinken — MyTask Board." : "Managers have to link everything too — MyTask Board.",
+ "Auch die Monatsplanung läuft nie allein — Prio Board." : "The monthly planning never runs alone either — Prio Board.",
+ "Auch hier muss alles fertig werden" : "Everything has to be finished here too",
+ "Auch ungeplante Änderungen laufen gemeinsam mit dem Supervisor — Prio Board." : "Unplanned changes are also made together with the supervisor — Prio Board.",
+ "Auch wenn es ein Projekt betrifft: Es ist nur ein Handgriff — Frage 1 kommt zuerst, also Mini Task." : "Even though it concerns a project, it's just one quick step — question 1 comes first, so it's a mini task.",
+ "Backlog fängt auf, was sonst ins MyTask Board gehören würde." : "Backlog catches what would otherwise belong in the MyTask Board.",
+ "Backlog fängt persönliche Merkposten für Accounts ohne MyTask Board auf." : "Backlog catches personal reminders for accounts without a MyTask Board.",
+ "Backlog gibt es nur im Team Task Board." : "Backlog exists only in the Team Task Board.",
+ "Backlog und Weekly" : "Backlog and Weekly",
+ "Backlog, Weekly, Today, For Review — vier Werte." : "Backlog, Weekly, Today, For Review — four values.",
+ "Bearbeiter ist fertig, wartet auf Supervisor-Kontrolle" : "The assignee is done and is waiting for the supervisor's check",
+ "Bei Fertigstellung müssen Status UND PRIO PLAN gemeinsam gesetzt werden — Team Task Board." : "When finishing, Status AND PRIO PLAN have to be set together — Team Task Board.",
+ "Bei delegierten Aufgaben gehört immer ein EE ins Description-Feld — MyTask Board." : "For delegated tasks, an EE always belongs in the description field — MyTask Board.",
+ "Bei einer delegierten Aufgabe wird kein EE in die Beschreibung geschrieben." : "For a delegated task, no EE is written into the description.",
+ "Beide Felder müssen gemeinsam gesetzt werden — Team Task Board." : "Both fields have to be set together — Team Task Board.",
+ "Beides gleichzeitig ist verboten" : "Doing both at the same time is forbidden",
+ "Beschreibt eine Tätigkeit, kein Ergebnis — „fertig“ bleibt Meinungssache." : "Describes an activity, not a result — “done” stays a matter of opinion.",
+ "Besprochen wird nur, was auch tatsächlich in der Agenda steht — keine Ad-hoc-Themen." : "Only what is actually in the agenda gets discussed — no ad-hoc topics.",
+ "Bewusst entschieden: übernehmen oder streichen" : "A deliberate decision: carry over or drop",
+ "Bewusst zurückgestellt — „on hold“." : "Deliberately put aside — “on hold”.",
+ "Bewusste Pause ohne Blocker — „on hold“." : "A deliberate pause with no blocker — “on hold”.",
+ "Bewusste Pause ohne externen Blocker — „on hold“." : "A deliberate pause with no external blocker — “on hold”.",
+ "Bewusste Pause — „on hold“." : "A deliberate pause — “on hold”.",
+ "Bewusste Pause, kein Blocker — „on hold“." : "A deliberate pause, no blocker — “on hold”.",
+ "Bewusste Priorisierung — „on hold“." : "A deliberate prioritization — “on hold”.",
+ "Braucht die Antwort Handarbeit, ist es ein Task, kein Agendapunkt — Agenda." : "If the answer itself needs hands-on work, it's a task, not an agenda point — Agenda.",
+ "Braucht eine Entscheidung/Freigabe — Agendapunkt." : "Needs a decision/approval — agenda point.",
+ "Braucht eine Freigabe — Agendapunkt." : "Needs an approval — agenda point.",
+ "ClickUp verlangt das aus Lizenzgründen" : "ClickUp requires it for licensing reasons",
+ "DELTA-Subtask an der Prio-Karte" : "DELTA subtask on the Prio card",
+ "DELTA-Task im eigenen MyTask Board" : "DELTA task in your own MyTask Board",
+ "Darf die Prio-Karte selbst jemals auf „Today's Worklist“ stehen?" : "May the Prio card itself ever be on “Today's Worklist”?",
+ "Das Ergebnis der Quartalsplanung ist eine finale Liste von 10–20 Projekten." : "The result of the quarterly planning is a final list of 10–20 projects.",
+ "Das Feld PRIO PLAN" : "The PRIO PLAN field",
+ "Das Feld PRIO PLAN ist optional" : "The PRIO PLAN field is optional",
+ "Das WIP-Limit von ca. 10 Aufgaben wird überschritten — MyTask Board." : "The WIP limit of about 10 tasks is exceeded — MyTask Board.",
+ "Das ganze Team per Abstimmung" : "The whole team by vote",
+ "Das ist der Planungs-Rhythmus im Prio Board." : "That's the planning rhythm in the Prio Board.",
+ "Das ist ein Task, kein Agendapunkt — Agenda." : "That's a task, not an agenda point — Agenda.",
+ "Dass alle Werte gleich wichtig sind" : "That all values are equally important",
+ "Dass nur der letzte Wert zählt" : "That only the last value counts",
+ "Dass ältere Werte automatisch verschwinden" : "That older values disappear automatically",
+ "Deadlines im Monatsplan darf nur der Supervisor ändern — Prio Board." : "Only the supervisor may change deadlines in the monthly plan — Prio Board.",
+ "Deckt sowohl den Live-Gang als auch den Praxistest ab." : "Covers both the go-live and the real-world test.",
+ "Der Assignee" : "The assignee",
+ "Der Assignee selbst" : "The assignee themselves",
+ "Der Manager" : "The manager",
+ "Der Manager macht den Vorschlag, der Supervisor setzt die Deadline." : "The manager makes the proposal, the supervisor sets the deadline.",
+ "Der Rückblick klärt ehrlich, was fertig wurde und was nicht." : "The look back honestly clarifies what got finished and what didn't.",
+ "Der Status" : "The status",
+ "Der Status läuft als Badge unabhängig von der PRIO-PLAN-Spalte mit." : "The status runs along as a badge, independent of the PRIO PLAN column.",
+ "Der Supervisor" : "The supervisor",
+ "Der Supervisor allein" : "The supervisor alone",
+ "Der Supervisor entscheidet ohne den Manager" : "The supervisor decides without the manager",
+ "Der Supervisor hat die Karte geprüft und final bestätigt." : "The supervisor has reviewed the card and finally confirmed it.",
+ "Der Supervisor prüft die Review-Spalte und schließt final ab." : "The supervisor checks the review column and closes for good.",
+ "Der Supervisor wird bei einer grundlegenden Prioritätenänderung mitten im Quartal nicht einbezogen." : "The supervisor isn't involved in a fundamental change of priorities in the middle of the quarter.",
+ "Die Aufgabe ist inhaltlich fertig, wartet aber noch auf die Prüfung durch den Supervisor." : "The task is finished content-wise but is still waiting for the supervisor's review.",
+ "Die Aufgabe ist schon fertig" : "The task is already finished",
+ "Die Buchhaltung soll dir kurz bestätigen, dass die Zahlung an Anbieter Y raus ist." : "Accounting should briefly confirm to you that the payment to vendor Y has gone out.",
+ "Die Deadline" : "The deadline",
+ "Die Monatsplanung macht die Quartalsliste für den nächsten Monat konkret." : "The monthly planning makes the quarterly list concrete for the coming month.",
+ "Die Prio-Karte selbst gehört nie auf „Today“ — Prio Board." : "The Prio card itself never belongs on “Today” — Prio Board.",
+ "Die Prio-Karte „Affiliate-Programm Q4“ braucht eine Vertragsvorlage für neue Partner." : "The Prio card “Affiliate program Q4” needs a contract template for new partners.",
+ "Die Prio-Karte „Automatisierte Rechnungsstellung“ braucht einen Test mit zehn echten Rechnungen." : "The Prio card “Automated invoicing” needs a test with ten real invoices.",
+ "Die Quartalsplanung wird komplett ohne den Supervisor durchgeführt." : "The quarterly planning is carried out entirely without the supervisor.",
+ "Die Quartalsplanung zieht alles zurück auf This Quartal." : "The quarterly planning pulls everything back to This Quartal.",
+ "Die Rechnung von Anbieter Y soll an die Buchhaltung weitergeleitet werden." : "The invoice from vendor Y should be forwarded to accounting.",
+ "Die Werte bilden einen Trichter von grob (Quartal) zu fein (Today, nur für Subtasks)." : "The values form a funnel from coarse (quarter) to fine (Today, subtasks only).",
+ "Die hellste Farbe, wie This Quartal" : "The lightest color, like This Quartal",
+ "Diese vier Werte gruppieren das Kanban Board im Team Task Board." : "These four values group the Kanban board in the Team Task Board.",
+ "Dieselbe Farbe wie This Month" : "The same color as This Month",
+ "Direkt im Weekly Manager Meeting" : "Right in the Weekly Manager Meeting",
+ "Dokumentiert und bereits erprobt." : "Documented and already tried out.",
+ "Don't-Jäger" : "Don't hunter",
+ "Drei konkrete, prüfbare Kriterien — jeder kann ohne Diskussion sagen, ob es fertig ist." : "Three concrete, verifiable criteria — anyone can say without discussion whether it's done.",
+ "Drei konkrete, unabhängig prüfbare Teilergebnisse." : "Three concrete, independently verifiable partial results.",
+ "Du arbeitest gerade aktiv an der Aufgabe." : "You are actively working on the task right now.",
+ "Du brauchst von Lisa die aktuelle Preisliste als PDF." : "You need the current price list as a PDF from Lisa.",
+ "Du brauchst von Tomas den Link zur Präsentation vom letzten Meeting." : "You need the link to the presentation from the last meeting from Tomas.",
+ "Du hast deinen Teil erledigt, wartest jetzt auf eine Rückmeldung von einem Kollegen, bevor es weitergehen kann." : "You've done your part and are now waiting for a reply from a colleague before things can continue.",
+ "Du hast schon mal angefangen, pausierst jetzt aber bewusst — kein externer Blocker, du hast einfach etwas Wichtigeres vor." : "You've already started but are now pausing deliberately — no external blocker, you simply have something more important to do.",
+ "Du kannst mit dem Vertrag nicht weitermachen, weil die Rechtsabteilung noch nicht geantwortet hat." : "You can't continue with the contract because the legal department hasn't replied yet.",
+ "Du verfolgst aktiv, dass die Person, an die du delegiert hast, gerade arbeitet." : "You are actively following that the person you delegated to is working on it right now.",
+ "Du wartest auf eine Rückmeldung von Anbieter X, bevor du bei deiner MyTask-Karte weitermachen kannst." : "You're waiting for a reply from vendor X before you can continue with your MyTask card.",
+ "EE fehlt — MyTask Board." : "EE missing — MyTask Board.",
+ "EE fehlt — Team Task Board." : "EE missing — Team Task Board.",
+ "EE ist bei Delegation Pflicht — Team Task Board." : "An EE is mandatory when delegating — Team Task Board.",
+ "Edson soll dem Kunden kurz den Eingang der Bestellung bestätigen." : "Edson should briefly confirm receipt of the order to the customer.",
+ "Edson soll den Vertrag mit dem Reinigungsdienst prüfen und Verbesserungen vorschlagen. Kein Projekt dahinter." : "Edson should review the contract with the cleaning service and suggest improvements. No project behind it.",
+ "Edson soll die Teilnehmerliste fürs Meeting an alle schicken." : "Edson should send the attendee list for the meeting to everyone.",
+ "Edson soll die alte Kundenliste bereinigen und Dubletten entfernen — keine Prio-Karte dahinter." : "Edson should clean up the old customer list and remove duplicates — no Prio card behind it.",
+ "Edson soll dir die Telefonnummer des neuen Ansprechpartners bei Partner X schicken." : "Edson should send you the phone number of the new contact at partner X.",
+ "Edson soll ein Angebot für einen Neukunden erstellen. Das gehört zu keinem Projekt." : "Edson should create a quote for a new customer. It doesn't belong to any project.",
+ "Ein 1-2-1-Punkt, der noch nicht fertig durchdacht ist, wird trotzdem schon auf „AGENDA - OPEN“ gesetzt." : "A 1-2-1 point that hasn't been fully thought through yet is set to “AGENDA - OPEN” anyway.",
+ "Ein Agendapunkt hat ein Ergebnis, das als Kommentar dokumentiert wurde." : "An agenda point has a result that was documented as a comment.",
+ "Ein Agendapunkt ist vollständig abgeschlossen, inklusive ausgelagerter Folgeaufgabe." : "An agenda point is completely finished, including the follow-up task that was spun out.",
+ "Ein Agendapunkt ist zurückgestellt, weil er aktuell nicht mehr dringend ist — kein Blocker." : "An agenda point is put aside because it's no longer urgent right now — no blocker.",
+ "Ein Agendapunkt lautet „Budget-Tabelle aktualisieren“ — das ist reine Handarbeit, kein Diskussionsthema." : "An agenda point reads “Update budget spreadsheet” — that's pure hands-on work, not a discussion topic.",
+ "Ein Agendapunkt wartet auf eine Antwort der zuständigen Person, bevor er geklärt werden kann." : "An agenda point is waiting for an answer from the responsible person before it can be resolved.",
+ "Ein Agendapunkt wird auf „closed“ gesetzt, ohne dass ein Ergebnis in der Description steht." : "An agenda point is set to “closed” without a result in the description.",
+ "Ein Agendapunkt wird gerade im Meeting besprochen." : "An agenda point is being discussed in the meeting right now.",
+ "Ein Agendapunkt wird mit dem Kopf beantwortet, nicht mit den Händen — Agenda." : "An agenda point is answered with the head, not the hands — Agenda.",
+ "Ein Backlog-Eintrag im Team Task Board wurde noch nicht mal gesichtet." : "A Backlog entry in the Team Task Board hasn't even been looked at yet.",
+ "Ein Bugfix hängt fest, weil auf Zugangsdaten vom Hosting-Anbieter gewartet wird." : "A bug fix is stuck because access credentials from the hosting provider are being awaited.",
+ "Ein Bugfix ist umgesetzt und getestet, wartet auf finale Abnahme." : "A bug fix is implemented and tested, waiting for final sign-off.",
+ "Ein Bugfix wird von einem Entwickler gerade umgesetzt." : "A bug fix is being implemented by a developer right now.",
+ "Ein Bugfix — klassischer Team-Task-Board-Fall." : "A bug fix — a classic Team Task Board case.",
+ "Ein Feature wird bewusst on hold gesetzt, bis mehr Kapazität im Team frei ist." : "A feature is deliberately put on hold until more capacity is free on the team.",
+ "Ein Manager hat kein eigenes MyTask-Board-Pendant im Prio Board — wohin mit persönlichen Merkposten zu einem Prio-Projekt?" : "A manager has no MyTask Board counterpart in the Prio Board — where do personal reminders about a Prio project go?",
+ "Ein Manager markiert sein eigenes Projekt als final abgeschlossen, ohne Prüfung durch den Supervisor." : "A manager marks their own project as finally completed without a review by the supervisor.",
+ "Ein Manager plant die Monatsprioritäten im Alleingang, ohne Rücksprache mit dem Supervisor." : "A manager plans the monthly priorities alone, without consulting the supervisor.",
+ "Ein Manager setzt für sein nächstes Quartal ganz allein neue Prioritäten, ohne den Supervisor einzubeziehen." : "A manager sets new priorities for their next quarter entirely alone, without involving the supervisor.",
+ "Ein Manager setzt seine ganze Prio-Karte auf „Today“, weil er heute daran arbeiten will." : "A manager sets their whole Prio card to “Today” because they want to work on it today.",
+ "Ein Manager trägt „an Team X delegiert“ ein, ohne festzuhalten, woran er den Erfolg später erkennt." : "A manager enters “delegated to team X” without noting how they'll recognize success later.",
+ "Ein Manager verlinkt seine zugewiesenen Team-Tasks nicht in sein persönliches MyTask Board." : "A manager doesn't link their assigned team tasks into their personal MyTask Board.",
+ "Ein Manager ändert eigenständig die Deadline seiner Prio-Karte, ohne den Supervisor zu fragen." : "A manager changes the deadline of their Prio card on their own, without asking the supervisor.",
+ "Ein Mitarbeiter setzt seine eigene Prio-Karte selbst auf „closed“." : "An employee sets their own Prio card to “closed” themselves.",
+ "Ein MyTask-Eintrag ist erledigt und verschwindet von deiner aktiven Liste." : "A MyTask entry is finished and disappears from your active list.",
+ "Ein MyTask-Eintrag ist erledigt." : "A MyTask entry is finished.",
+ "Ein MyTask-Eintrag wird bewusst pausiert, du kommst später dazu." : "A MyTask entry is deliberately paused; you'll get to it later.",
+ "Ein Prio-Board-Projekt hat 3 Subtasks. Wo dürfen diese auf „Today's Worklist“ stehen?" : "A Prio Board project has 3 subtasks. Where may “Today's Worklist” be set?",
+ "Ein Prio-Projekt kann nicht weitergehen, weil das Budget noch nicht final freigegeben ist." : "A Prio project can't move on because the budget hasn't been finally approved yet.",
+ "Ein Projekt im Prio Board wurde final abgenommen und geschlossen." : "A project in the Prio Board was finally signed off and closed.",
+ "Ein Projekt wird von „This Month“ auf „This Week“ gesetzt — in welchem Meeting passiert das normalerweise?" : "A project is moved from “This Month” to “This Week” — in which meeting does that normally happen?",
+ "Ein Projekt wird von „This Quartal“ auf „This Month“ gesetzt — in welchem Meeting passiert das normalerweise?" : "A project is moved from “This Quartal” to “This Month” — in which meeting does that normally happen?",
+ "Ein Projekt, das nicht mehr relevant ist, wird aus dem Board entfernt statt dokumentiert abgeschlossen." : "A project that's no longer relevant is removed from the board instead of being closed with documentation.",
+ "Ein Punkt wird abgeschlossen, obwohl die nötige Folgeaufgabe nie ins MyTask Board ausgelagert wurde." : "A point is closed even though the necessary follow-up task was never spun out into the MyTask Board.",
+ "Ein Rechnungs-Check wird bewusst verschoben, weil aktuell dringendere Team-Tasks vorgehen." : "An invoice check is deliberately postponed because more urgent team tasks take priority right now.",
+ "Ein Rechnungsprüfungs-Task liegt frisch im Team-Board, noch ohne jede Aktivität." : "An invoice-check task has just landed in the team board, with no activity yet.",
+ "Ein Task im MyTask Board wird gerade von dir selbst abgearbeitet." : "A task in the MyTask Board is being worked on by you right now.",
+ "Ein Task ist eingetragen, aber noch niemand hat angefangen." : "A task has been entered, but nobody has started yet.",
+ "Ein Task ist im Team Task Board „done“ UND „For Review“ — was bedeutet das?" : "A task in the Team Task Board is “done” AND “For Review” — what does that mean?",
+ "Ein Task wird auf Status „done“ gesetzt, aber PRIO PLAN bleibt auf „Today“ stehen, statt auf „For Review“ zu wechseln." : "A task is set to status “done”, but PRIO PLAN stays on “Today” instead of switching to “For Review”.",
+ "Ein Team-Task ist bewusst zurückgestellt, weil aktuell Wichtigeres anliegt." : "A team task is deliberately put aside because something more important is pending right now.",
+ "Ein Team-Task ist erledigt und bereit zur Kontrolle." : "A team task is finished and ready for review.",
+ "Ein Team-Task wartet auf die Freigabe eines externen Partners." : "A team task is waiting for an external partner's approval.",
+ "Ein Team-Task wird an ein Teammitglied delegiert, ohne festzulegen, was „fertig“ bedeutet." : "A team task is delegated to a team member without defining what “done” means.",
+ "Ein Team-Task wurde vom Supervisor kontrolliert und final geschlossen." : "A team task was checked by the supervisor and finally closed.",
+ "Ein Team-Task-Ergebnis liegt vor, PRIO PLAN steht schon auf „For Review“." : "A team task's result is available, and PRIO PLAN is already on “For Review”.",
+ "Ein Teammitglied hat 2 Karten dauerhaft auf „in progress“ liegen, ohne wirklich an beiden zu arbeiten." : "A team member has 2 cards permanently sitting on “in progress” without really working on both.",
+ "Ein Teammitglied hat die Karte gerade auf „Today“ gezogen und arbeitet daran." : "A team member has just pulled the card to “Today” and is working on it.",
+ "Ein Teammitglied hat gleichzeitig 3 Karten auf „in progress“ im Team Task Board." : "A team member has 3 cards on “in progress” at the same time in the Team Task Board.",
+ "Ein Teammitglied mit eingeschränktem Account hat eine persönliche Merkaufgabe. Wohin damit?" : "A team member with a restricted account has a personal reminder task. Where does it go?",
+ "Ein Teammitglied springt zwischen 3 parallelen „in progress“-Karten hin und her." : "A team member jumps back and forth between 3 parallel “in progress” cards.",
+ "Ein aussagekräftiges EE ist Pflicht — Team Task Board." : "A meaningful EE is mandatory — Team Task Board.",
+ "Ein delegierter Task wurde gerade erst zugewiesen, die Person hat noch nicht reagiert." : "A delegated task has just been assigned, and the person hasn't reacted yet.",
+ "Ein einzelner Handgriff in wenigen Minuten — ein zugewiesener Kommentar reicht." : "A single step in a few minutes — an assigned comment is enough.",
+ "Ein einzelner, in sich abgeschlossener Schritt im Tagesgeschäft — gehört ins Team Task Board." : "A single, self-contained step in the day-to-day work — belongs in the Team Task Board.",
+ "Ein externer Blocker verhindert das Weitermachen — „blocked“." : "An external blocker prevents continuing — “blocked”.",
+ "Ein halbfertiger 1-2-1-Punkt wird ins nächste Meeting gedrückt, statt ehrlich auf „NOT READY“ zu bleiben." : "A half-finished 1-2-1 point gets pushed into the next meeting instead of honestly staying on “NOT READY”.",
+ "Ein längst erledigter Task steht immer noch auf „done“, nie auf „closed“." : "A long-finished task is still on “done”, never on “closed”.",
+ "Ein nachgehaltener Task hat kein EE, sodass später niemand weiß, ob die Person wirklich fertig ist." : "A tracked task has no EE, so later nobody knows whether the person is really done.",
+ "Ein neuer Agendapunkt wurde eben erst eingetragen, noch nicht mal gelesen." : "A new agenda point has just been entered, not even read yet.",
+ "Ein wichtiger delegierter Task taucht nirgends im eigenen MyTask Board auf, weil er nicht verlinkt wurde." : "An important delegated task doesn't show up anywhere in your own MyTask Board because it wasn't linked.",
+ "Eine 1-2-1-Agenda ist vollständig geklärt und dokumentiert, keine offenen Punkte mehr." : "A 1-2-1 agenda is completely resolved and documented, no open points left.",
+ "Eine 1-2-1-Agenda wird gerade schriftlich per Kommentar geklärt." : "A 1-2-1 agenda is being clarified in writing via comments right now.",
+ "Eine Agenda-Karte wird auf „closed“ gesetzt, direkt nachdem sie „done“ wurde, ohne dass die Zusammenfassung geschrieben wurde." : "An agenda card is set to “closed” right after it became “done”, without the summary being written.",
+ "Eine Aufgabe wird ins Board geworfen, ohne dass jemand dafür zuständig gemacht wird — außerhalb vom Backlog." : "A task is thrown into the board without anyone being made responsible for it — outside the Backlog.",
+ "Eine Entscheidung, die gemeinsam getroffen werden muss — Agendapunkt." : "A decision that has to be made together — agenda point.",
+ "Eine Frage, die eine gemeinsame Entscheidung braucht — gehört in die Agenda, nicht in ein Task-Board." : "A question that needs a joint decision — belongs in the Agenda, not in a task board.",
+ "Eine Grundsatzfrage, die gemeinsam abgestimmt werden muss — ein Agendapunkt." : "A fundamental question that has to be agreed on together — an agenda point.",
+ "Eine Karte im Team Task Board hat keinen Assignee, obwohl sie längst in Weekly steht." : "A card in the Team Task Board has no assignee even though it has long been in Weekly.",
+ "Eine MyTask-Karte wartet, bis du selbst Zeit dafür hast." : "A MyTask card is waiting until you have time for it yourself.",
+ "Eine Person packt an einem Tag über 20 Aufgaben auf „Today's Worklist“." : "A person puts more than 20 tasks on “Today's Worklist” in a single day.",
+ "Eine Prio-Karte für nächstes Quartal ist angelegt, aber noch niemand hat mit den Subtasks begonnen." : "A Prio card for next quarter has been created, but nobody has started on the subtasks yet.",
+ "Eine Prio-Karte hat gerade ihren ersten Subtask in Bearbeitung." : "A Prio card has just got its first subtask in progress.",
+ "Eine Prio-Karte ist inhaltlich abgeschlossen, wartet auf die finale Supervisor-Prüfung." : "A Prio card is finished content-wise and is waiting for the supervisor's final review.",
+ "Eine Prio-Karte kann nicht weiterlaufen, weil ein delegierter Subtask noch offen ist." : "A Prio card can't move on because a delegated subtask is still open.",
+ "Eine Prio-Karte selbst (nicht ihre Subtasks) wird auf PRIO PLAN „Today's Worklist“ gesetzt." : "A Prio card itself (not its subtasks) is set to PRIO PLAN “Today's Worklist”.",
+ "Eine Prio-Karte wird bewusst pausiert, weil die Priorität diesen Monat woanders liegt." : "A Prio card is deliberately paused because the priority lies elsewhere this month.",
+ "Eine Prio-Karte wurde vom Supervisor geprüft und bestätigt — verschwindet von der aktiven Liste." : "A Prio card was reviewed and confirmed by the supervisor — it disappears from the active list.",
+ "Eine Recherche-Aufgabe im MyTask Board wird bewusst pausiert, bis mehr Informationen vorliegen." : "A research task in the MyTask Board is deliberately paused until more information is available.",
+ "Eine Rechnungsprüfung ist abgeschlossen, wartet auf Bestätigung durch den Supervisor." : "An invoice check is finished, waiting for confirmation by the supervisor.",
+ "Eine Team-Task-Karte hat keine Erfolgskriterien, obwohl sie an jemand anderen delegiert wurde." : "A team task card has no success criteria even though it was delegated to someone else.",
+ "Eine Team-Task-Karte liegt seit einer Woche unangetastet in „Weekly“, niemand hat begonnen." : "A team task card has been sitting untouched in “Weekly” for a week; nobody has started.",
+ "Eine Team-Task-Karte wartet auf ein fehlendes Tool, das erst freigeschaltet werden muss." : "A team task card is waiting for a missing tool that first has to be enabled.",
+ "Eine Team-Task-Karte wird von „Weekly“ auf „Today“ gezogen — wann passiert das typischerweise?" : "A team task card is pulled from “Weekly” to “Today” — when does that typically happen?",
+ "Eine Today-Karte hat niemanden zugewiesen, obwohl sie heute erledigt werden soll." : "A Today card has nobody assigned even though it's supposed to get done today.",
+ "Eine delegierte Aufgabe wird nachgehalten, ohne ein EE ins Description-Feld zu schreiben." : "A delegated task is being tracked without writing an EE into the description field.",
+ "Eine dir zugewiesene Aufgabe wird nicht ins MyTask Board verlinkt." : "A task assigned to you isn't linked into the MyTask Board.",
+ "Eine eigene, auffällige Farbe (Pink)" : "Its own, eye-catching color (pink)",
+ "Eine einzelne Aufgabe, die du persönlich nachhältst — MyTask Board." : "A single task you personally keep track of — MyTask Board.",
+ "Eine fertige Karte taucht in der Review-Spalte nicht auf, weil nur der Status, nicht das Feld aktualisiert wurde." : "A finished card doesn't show up in the Review column because only the status was updated, not the field.",
+ "Eine neue Projektkarte im Prio Board wartet auf den Start nach der Monatsplanung." : "A new project card in the Prio Board is waiting to start after the monthly planning.",
+ "Eine nicht mehr benötigte Karte wird einfach aus dem Prio-Plan gelöscht." : "A card that's no longer needed is simply deleted from the Prio plan.",
+ "Eine persönliche Merkaufgabe, die du selbst nachhältst — typisch fürs MyTask Board." : "A personal reminder task you keep track of yourself — typical for the MyTask Board.",
+ "Einen abnehmenden Zeithorizont, vom Quartal bis zum Tag" : "A shrinking time horizon, from the quarter down to the day",
+ "Einzelne Rechnungsprüfung — Team Task Board." : "A single invoice check — Team Task Board.",
+ "Einzelne persönliche Aufgabe — MyTask Board." : "A single personal task — MyTask Board.",
+ "Einzelner, schnell erledigter Sicherheits-Task im Tagesgeschäft — Team Task Board." : "A single, quickly done security task in the day-to-day work — Team Task Board.",
+ "Entscheidung über Budget — Agendapunkt." : "A decision about budget — agenda point.",
+ "Er ist blockiert" : "It is blocked",
+ "Er ist final geschlossen" : "It is finally closed",
+ "Er ist noch nicht begonnen" : "It hasn't been started yet",
+ "Ergebnis ist ein konkretes, geprüftes Dokument." : "The result is a concrete, reviewed document.",
+ "Ergebnis liegt vor — „done“." : "The result is available — “done”.",
+ "Ergebnis muss erst in der Description stehen — Agenda." : "The result has to be in the description first — Agenda.",
+ "Erledigtes bleibt tagelang offen, statt es zeitnah auf „closed“ zu setzen." : "Finished items stay open for days instead of being promptly set to “closed”.",
+ "Erst beides — Ergebnis + Folgeaufgabe — dann closed — Agenda." : "Both first — result + follow-up task — then closed — Agenda.",
+ "Erst vollständig formulieren, dann „OPEN“ — Agenda." : "Phrase it completely first, then “OPEN” — Agenda.",
+ "Erst wenn PRIO PLAN auf This Week steht" : "Only once PRIO PLAN is set to This Week",
+ "Es ersetzt die Monatsplanung" : "It replaces the monthly planning",
+ "Es gibt keine Farbcodierung" : "There is no color coding",
+ "Es gibt keinen festen Termin" : "There is no fixed date",
+ "Es ist nur für neue Manager gedacht" : "It's only meant for new managers",
+ "Es wird bewusst entschieden, was übernommen und was gestrichen wird." : "A conscious decision is made about what gets carried over and what gets dropped.",
+ "Externer Blocker — „blocked“." : "External blocker — “blocked”.",
+ "Feedback zu etwas Konkretem — Agendapunkt." : "Feedback on something concrete — agenda point.",
+ "Fehlende Verlinkung verstößt gegen die Grundregel „Alles verlinken“ — MyTask Board." : "Missing links violate the basic rule “Link everything” — MyTask Board.",
+ "Fertig aus Bearbeitersicht — „done“." : "Finished from the assignee's point of view — “done”.",
+ "Fertig — „done“." : "Finished — “done”.",
+ "Fertig, aber noch nicht final bestätigt — „done“." : "Finished, but not yet finally confirmed — “done”.",
+ "Fertig, aber noch nicht final geprüft — „done“." : "Finished, but not yet finally reviewed — “done”.",
+ "Fertig, wartet auf Abnahme — „done“." : "Finished, waiting for sign-off — “done”.",
+ "Fertig, wartet auf Kontrolle — „done“." : "Finished, waiting for review — “done”.",
+ "Fertige MyTask-Einträge sammeln sich seit Wochen an, weil niemand sie abschließt." : "Finished MyTask entries have been piling up for weeks because nobody closes them.",
+ "Final abgeschlossen — „closed“." : "Finally completed — “closed”.",
+ "Final abschließen ist Supervisor-Sache — Prio Board." : "Closing for good is the supervisor's job — Prio Board.",
+ "Final geschlossen — „closed“." : "Finally closed — “closed”.",
+ "For Review ist die Kontroll-Spalte für den Supervisor." : "For Review is the review column for the supervisor.",
+ "Freitags 17 Uhr" : "Fridays at 5 pm",
+ "Frisch eingetragen, noch keine Klärung begonnen — „to do“." : "Just entered, no clarification started yet — “to do”.",
+ "Funktionsnachweis durch echte Nutzer." : "Proof that it works, from real users.",
+ "Für Aufgaben des Supervisors" : "For the supervisor's tasks",
+ "Für Aufgaben von Mitgliedern ohne eigenes MyTask Board" : "For tasks of members without their own MyTask Board",
+ "Für Aufgaben, die abgelehnt wurden" : "For tasks that were rejected",
+ "Für Aufgaben, die auf Supervisor-Kontrolle warten" : "For tasks waiting for the supervisor's check",
+ "Für Aufgaben, die noch nicht begonnen wurden" : "For tasks that haven't been started yet",
+ "Für das Projekt „Employer Branding“ soll Lisa einen Social-Media-Plan für zwei Monate erstellen." : "For the project “Employer Branding”, Lisa should create a social media plan for two months.",
+ "Für das Projekt „Onboarding-Prozess überarbeiten“ soll HR eine Checkliste für den ersten Arbeitstag erstellen." : "For the project “Revise onboarding process”, HR should create a checklist for the first day of work.",
+ "Für die Prio-Karte „2FA für alle Admins“ soll Lukas eine Schritt-für-Schritt-Anleitung fürs Wiki schreiben." : "For the Prio card “2FA for all admins”, Lukas should write a step-by-step guide for the wiki.",
+ "Für die Prio-Karte „CRM-Einführung“ sollen drei Anbieter verglichen werden." : "For the Prio card “CRM rollout”, three vendors should be compared.",
+ "Für die Prio-Karte „MVP-Launch“ brauchst du nur kurz das aktuelle Logo als Datei." : "For the Prio card “MVP launch” you just quickly need the current logo as a file.",
+ "Für die Prio-Karte „Neue Preisstruktur“ soll Edson eine Wettbewerbsanalyse mit fünf Konkurrenten erstellen." : "For the Prio card “New pricing structure”, Edson should create a competitor analysis with five competitors.",
+ "Für die Prio-Karte „Recruiting Entwickler“ sollen fünf Varianten der Stellenanzeige getestet werden." : "For the Prio card “Developer recruiting”, five variants of the job ad should be tested.",
+ "Für die Prio-Karte „TES Prague 2026“ soll Svatava drei Locations anfragen und Angebote einholen." : "For the Prio card “TES Prague 2026”, Svatava should contact three venues and request quotes.",
+ "Für die Prio-Karte „Website-Relaunch“ muss die neue Startseite getextet werden." : "For the Prio card “Website relaunch”, the new homepage needs to be written.",
+ "Für erledigte Aufgaben" : "For finished tasks",
+ "Für gelöschte Aufgaben" : "For deleted tasks",
+ "Für persönliche Merkposten" : "For personal reminders",
+ "Gar nicht dokumentieren" : "Don't document it at all",
+ "Gar nicht eintragen" : "Don't enter it at all",
+ "Gar nicht, das Feld gilt nicht für Subtasks" : "Not at all, the field doesn't apply to subtasks",
+ "Gehört zu einem Projekt bzw. einer Prio-Karte — also als DELTA-Subtask an der Prio-Karte, die Prio-Karte selbst bleibt bei dir." : "It belongs to a project or Prio card — so as a DELTA subtask on the Prio card; the Prio card itself stays with you.",
+ "Gemeinsames Ideensammeln — Agendapunkt." : "Collecting ideas together — agenda point.",
+ "Genau das ist der Sinn der Trennung von Status und PRIO PLAN." : "That's exactly the point of separating Status and PRIO PLAN.",
+ "Genau hier kommen Blocker auf den Tisch, statt im Board zu verstauben." : "This is exactly where blockers come to the table instead of gathering dust in the board.",
+ "Geprüft und bereits einmal angewendet." : "Reviewed and already applied once.",
+ "Geprüft und mit echtem Test versehen." : "Reviewed and backed by a real test.",
+ "Großes Event-Projekt mit vielen Teilschritten — Prio Board." : "A big event project with many sub-steps — Prio Board.",
+ "Großes, mehrwöchiges Vorhaben mit klaren Meilensteinen — gehört ins Prio Board." : "A big, multi-week undertaking with clear milestones — belongs in the Prio Board.",
+ "Großes, mehrwöchiges Vorhaben mit vielen Teilschritten — Prio Board." : "A big, multi-week undertaking with many sub-steps — Prio Board.",
+ "Grundsatzdiskussion — Agendapunkt." : "A fundamental discussion — agenda point.",
+ "Grundsatzfrage, die gemeinsam entschieden wird — Agendapunkt." : "A fundamental question decided together — agenda point.",
+ "Größeres technisches Projekt über mehrere Wochen — Prio Board." : "A larger technical project over several weeks — Prio Board.",
+ "Gutes EE" : "Good EE",
+ "Gutes oder schlechtes EE?" : "Good or bad EE?",
+ "Hängt an einer anderen Person/Partei — „blocked“." : "Depends on another person/party — “blocked”.",
+ "Im 1-2-1 wird plötzlich über ein Thema gesprochen, das nicht vorher eingetragen wurde." : "In the 1-2-1, a topic is suddenly discussed that wasn't entered beforehand.",
+ "Im Daily Stand-up" : "In the daily stand-up",
+ "Im Daily Stand-up wird abgeglichen, was heute dran ist." : "The daily stand-up is where you align on what's due today.",
+ "Im Daily Stand-up zieht das Team, was heute drankommt." : "In the daily stand-up the team pulls what's due today.",
+ "Im Monatsmeeting" : "In the monthly meeting",
+ "Im MyTask Board ist PRIO PLAN dasselbe Feld wie im Prio Board — welche zwei Werte sind dort am wichtigsten?" : "In the MyTask Board, PRIO PLAN is the same field as in the Prio Board — which two values matter most there?",
+ "Im MyTask Board zählen vor allem Today's Worklist und This Week." : "In the MyTask Board, mainly Today's Worklist and This Week count.",
+ "Im Projekt „A/B-Test Checkout“ soll Tomas nach zwei Wochen die Ergebnisse auswerten und eine Empfehlung schreiben." : "In the project “A/B test checkout”, Tomas should evaluate the results after two weeks and write a recommendation.",
+ "Im Projekt „Checkout-Redesign“ soll das Designteam drei Entwürfe für die Bezahlseite liefern." : "In the project “Checkout redesign”, the design team should deliver three drafts for the payment page.",
+ "Im Projekt „MVP-Launch für neue Marke“ soll Lukas den Payment-Flow mit drei Testkarten testen." : "In the project “MVP launch for new brand”, Lukas should test the payment flow with three test cards.",
+ "Im Projekt „Migration Zahlungsplattform“ sollen alle bestehenden Abos übertragen und geprüft werden." : "In the project “Payment platform migration”, all existing subscriptions should be transferred and checked.",
+ "Im Projekt „Stripe LATAM“ soll Lukas dir nur den Namen des Ansprechpartners bei Stripe schicken." : "In the project “Stripe LATAM”, Lukas should just send you the name of the contact at Stripe.",
+ "Im Projekt „Wissensdatenbank einführen“ sollen die ersten 20 Artikel geschrieben werden." : "In the project “Roll out knowledge base”, the first 20 articles should be written.",
+ "Im Quartalsmeeting" : "In the quarterly meeting",
+ "Im Rahmen der Prio-Karte „Expansion LATAM“ soll Tomas die rechtlichen Anforderungen in Brasilien recherchieren." : "As part of the Prio card “LATAM expansion”, Tomas should research the legal requirements in Brazil.",
+ "Im Rahmen der Prio-Karte „Support-Chat einführen“ soll das Support-Team Antwortvorlagen für die zehn häufigsten Fragen schreiben." : "As part of the Prio card “Roll out support chat”, the support team should write reply templates for the ten most common questions.",
+ "Im Team Task Board als Kommentar" : "As a comment in the Team Task Board",
+ "Im Team Task Board: „für Teammitglieder mit eingeschränktem Account, die kein eigenes MyTask Board haben“ — welcher Wert?" : "In the Team Task Board: “for team members with a restricted account who have no MyTask Board of their own” — which value?",
+ "Im Team-Meeting wird spontan ein Thema besprochen, das nie vorher in die Agenda eingetragen wurde." : "In the team meeting, a topic is spontaneously discussed that was never entered into the agenda beforehand.",
+ "Im Weekly Manager Meeting wird der Weekly Plan festgelegt." : "The Weekly Plan is set in the Weekly Manager Meeting.",
+ "Im Weekly Manager Meeting wird priorisiert, was diese Woche dran ist." : "In the Weekly Manager Meeting, what's due this week gets prioritized.",
+ "Im Zweifel lieber einen eigenen Task: Der hat ein sauberes EE, und du bekommst eher, was du brauchst — ohne Projekt also im eigenen MyTask Board." : "When in doubt, write a separate task: it has a clean EE, and you're more likely to get what you need — with no project, that means your own MyTask Board.",
+ "In die Agenda" : "Into the Agenda",
+ "In welchem Board hat PRIO PLAN die Werte Backlog / Weekly / Today / For Review?" : "In which board does PRIO PLAN have the values Backlog / Weekly / Today / For Review?",
+ "In welchem Board hat PRIO PLAN die Werte Today's Worklist / This Week / This Month / This Quartal?" : "In which board does PRIO PLAN have the values Today's Worklist / This Week / This Month / This Quartal?",
+ "Ins Backlog des Team Task Boards" : "Into the Team Task Board's Backlog",
+ "Ins Prio Board" : "Into the Prio Board",
+ "Ins Prio Board als neue Karte" : "Into the Prio Board as a new card",
+ "Ins eigene MyTask Board, ggf. verlinkt mit dem Projekt" : "Into your own MyTask Board, linked to the project if needed",
+ "Irgendein Teammitglied" : "Any team member",
+ "Ist die Karte in progress, steht PRIO PLAN automatisch auf This Week." : "When the card is in progress, PRIO PLAN is automatically set to This Week.",
+ "Ja, aber nur im Quartal" : "Yes, but only in the quarter",
+ "Ja, beide Felder sind unabhängig" : "Yes, both fields are independent",
+ "Ja, das stimmt" : "Yes, that's correct",
+ "Ja, immer" : "Yes, always",
+ "Jeden Mittwoch, 13:00 Uhr, mit allen Managern." : "Every Wednesday at 1:00 pm, with all managers.",
+ "Jeder im Team" : "Anyone on the team",
+ "Jemand bringt im Quartalsmeeting ein komplett neues Thema ein, das nicht auf der Liste steht." : "Someone brings a completely new topic into the quarterly meeting that isn't on the list.",
+ "Jemand markiert einen 1-2-1-Punkt als bereit zur Diskussion, obwohl noch wichtige Informationen fehlen." : "Someone marks a 1-2-1 point as ready for discussion even though important information is still missing.",
+ "Jemand setzt PRIO PLAN auf „For Review“, vergisst aber den Status auf „done“ zu setzen." : "Someone sets PRIO PLAN to “For Review” but forgets to set the status to “done”.",
+ "Jemand startet gleichzeitig 4 Aufgaben und setzt sie alle auf „in progress“." : "Someone starts 4 tasks at the same time and sets them all to “in progress”.",
+ "Jemand trägt 15 Aufgaben gleichzeitig in „Today's Worklist“ im MyTask Board ein." : "Someone enters 15 tasks at once into “Today's Worklist” in the MyTask Board.",
+ "Jemand trägt „Neue Homepage bauen“ als Agendapunkt ein, obwohl das eigentlich Wochen an Arbeit braucht." : "Someone enters “Build new homepage” as an agenda point even though it actually takes weeks of work.",
+ "Kann eine Team-Task-Karte gleichzeitig „blocked“ (Status) und „Today“ (PRIO PLAN) sein?" : "Can a team task card be “blocked” (status) and “Today” (PRIO PLAN) at the same time?",
+ "Karten werden aus dem Plan nie gelöscht — Prio Board." : "Cards are never deleted from the plan — Prio Board.",
+ "Kein Erfolgskriterium, nur ein Zustand." : "No success criterion, just a state.",
+ "Kein Kriterium für Menge, Qualität oder Quelle." : "No criterion for quantity, quality or source.",
+ "Kein Kriterium, was genau „steht“ bedeutet." : "No criterion for what exactly “is done” means.",
+ "Kein Kriterium, woran man das erkennt." : "No criterion for how to tell.",
+ "Kein einziges prüfbares Kriterium — welche Prozesse, was heißt „besser“?" : "Not a single verifiable criterion — which processes, what does “better” mean?",
+ "Kein erkennbares Ziel oder Erfolgskriterium." : "No recognizable goal or success criterion.",
+ "Kein konkretes, prüfbares Kriterium." : "No concrete, verifiable criterion.",
+ "Keine Kriterien — eingerichtet mit welchen Feldern, für wen, getestet?" : "No criteria — set up with which fields, for whom, tested?",
+ "Keine Zahl, kein Zeitraum, nicht prüfbar." : "No number, no time frame, not verifiable.",
+ "Keine konkrete Zahl oder Zielgröße." : "No concrete number or target.",
+ "Klar abgegrenztes, geprüftes Ergebnis." : "A clearly defined, reviewed result.",
+ "Klar erkennbares Endergebnis, das jeder nachprüfen kann." : "A clearly recognizable end result that anyone can verify.",
+ "Klar messbar und dokumentiert." : "Clearly measurable and documented.",
+ "Klar, was zu tun ist und wo das Ergebnis landet." : "Clear what to do and where the result ends up.",
+ "Klarer Ablauf mit messbarem Ergebnis." : "A clear process with a measurable result.",
+ "Kleiner Setup-Task im Tagesgeschäft — Team Task Board." : "A small setup task in the day-to-day work — Team Task Board.",
+ "Kleiner technischer Fix — Team Task Board." : "A small technical fix — Team Task Board.",
+ "Kommt aus der Quartalsplanung" : "Comes from the quarterly planning",
+ "Konkret und mit echtem Funktionstest." : "Concrete and with a real functional test.",
+ "Konkret, prüfbar, sogar mit einem Nutzungs-Nachweis." : "Concrete, verifiable, even with proof of use.",
+ "Konkrete Anzahl plus sichtbares Ergebnis." : "A concrete number plus a visible result.",
+ "Konkrete Praxis- und Zeitkriterien." : "Concrete practical and time criteria.",
+ "Konkrete Quote und klares Endergebnis." : "A concrete rate and a clear end result.",
+ "Konkrete Standards und echter Test." : "Concrete standards and a real test.",
+ "Konkrete Zahlen als Kriterium." : "Concrete numbers as the criterion.",
+ "Konkrete, nachvollziehbare Schritte." : "Concrete, traceable steps.",
+ "Konkreter Einzelschritt im Team-Alltag — Team Task Board." : "A concrete single step in the team's daily routine — Team Task Board.",
+ "Konsequent schließen gehört zu den Praxis-Tipps — MyTask Board." : "Closing consistently is one of the practical tips — MyTask Board.",
+ "Lisa soll das unterschriebene Dokument in den richtigen Ordner hochladen." : "Lisa should upload the signed document into the right folder.",
+ "Lisa soll den Besprechungsraum für Freitag buchen." : "Lisa should book the meeting room for Friday.",
+ "Lisa soll ein neues Formular für Urlaubsanträge entwerfen. Ein Projekt gibt es dafür nicht." : "Lisa should design a new form for vacation requests. There's no project for it.",
+ "Lisa soll einmalig eine Übersicht aller laufenden Software-Abos mit Kosten erstellen, ohne Projektbezug." : "Lisa should create a one-time overview of all running software subscriptions with costs, with no project link.",
+ "Lukas soll die Präsentation für deinen Kundentermin nächste Woche vorbereiten. Sie gehört zu keinem Projekt." : "Lukas should prepare the presentation for your customer appointment next week. It doesn't belong to any project.",
+ "Lukas soll dir die Rechnungsnummer der letzten Hosting-Rechnung nennen." : "Lukas should tell you the invoice number of the last hosting invoice.",
+ "Lukas soll prüfen, ob alle Domain-Verträge rechtzeitig verlängert werden — ohne Projektbezug." : "Lukas should check whether all domain contracts are being renewed on time — with no project link.",
+ "Läuft über mehrere Wochen und bringt ein Abteilungsziel voran — ein klassisches Projekt fürs Prio Board." : "Runs over several weeks and moves a department goal forward — a classic project for the Prio Board.",
+ "Löschen ist nie die Lösung — Prio Board." : "Deleting is never the solution — Prio Board.",
+ "Maximal ca. 10 Aufgaben — sonst wird „Today“ selbst wieder zur Ablage." : "About 10 tasks at most — otherwise “Today” itself turns back into a dumping ground.",
+ "Mehr als ein Handgriff und kein Projekt dahinter — also ein DELTA-Task im eigenen MyTask Board, mit Kontext und EE." : "More than one quick step and no project behind it — so a DELTA task in your own MyTask Board, with context and an EE.",
+ "Mehrere Wochen Laufzeit, mehrere Teilschritte — ein Projekt fürs Prio Board." : "Several weeks of runtime, several sub-steps — a project for the Prio Board.",
+ "Mehrmonatiges Vorhaben mit Abteilungsziel — Prio Board." : "A multi-month undertaking with a department goal — Prio Board.",
+ "Mehrwöchiges Projekt mit klaren Meilensteinen — Prio Board." : "A multi-week project with clear milestones — Prio Board.",
+ "Mehrwöchiges Projekt mit mehreren Teilschritten — Prio Board." : "A multi-week project with several sub-steps — Prio Board.",
+ "Messbare Zielwerte statt vager Absicht." : "Measurable target values instead of a vague intention.",
+ "Mini Task (Kommentar zuweisen)" : "Mini task (assign a comment)",
+ "Mini Task oder DELTA-Task?" : "Mini task or DELTA task?",
+ "Mittwochs 13 Uhr" : "Wednesdays at 1 pm",
+ "Monatsplanung" : "Monthly planning",
+ "Montags 9 Uhr" : "Mondays at 9 am",
+ "Nein, PRIO PLAN bestimmt den Status" : "No, PRIO PLAN determines the status",
+ "Nein, beide Felder sind identisch" : "No, both fields are identical",
+ "Nein, blocked erzwingt automatisch Backlog" : "No, blocked automatically forces Backlog",
+ "Nein, das widerspricht sich" : "No, that's contradictory",
+ "Nein, generell darf gar kein Feld gesetzt werden" : "No, no field may be set at all",
+ "Nein, nur Subtasks dürfen das" : "No, only subtasks may do that",
+ "Nicht löschen, sondern dokumentiert abschließen — Prio Board." : "Don't delete — close it with documentation — Prio Board.",
+ "Nicht messbar, keine Zahl oder Kriterium." : "Not measurable, no number or criterion.",
+ "Nicht messbar, ohne konkrete Zahl oder Quelle." : "Not measurable, without a concrete number or source.",
+ "Nicht zeitnah geschlossen — MyTask Board." : "Not closed promptly — MyTask Board.",
+ "Nie, Deadlines sind optional" : "Never, deadlines are optional",
+ "Nie, das macht der Supervisor allein" : "Never, the supervisor does that alone",
+ "Niemand, das ist automatisiert" : "Nobody, it's automated",
+ "Niemand, das passiert automatisch" : "Nobody, it happens automatically",
+ "Niemand, sie ist fix" : "Nobody, it's fixed",
+ "Nirgends, das gehört ins 1-2-1" : "Nowhere, that belongs in the 1-2-1",
+ "Noch nicht auf Monat/Woche heruntergebrochen" : "Not yet broken down to month/week",
+ "Noch nicht begonnen — klassisches „to do“." : "Not started yet — classic “to do”.",
+ "Noch nicht begonnen — „to do“." : "Not started yet — “to do”.",
+ "Noch nicht begonnen, wartet auf Kapazität im Team — „to do“." : "Not started yet, waiting for capacity on the team — “to do”.",
+ "Nur aus Formalität" : "Only as a formality",
+ "Nur bei Backlog-Karten" : "Only for Backlog cards",
+ "Nur das Budget" : "Only the budget",
+ "Nur der Supervisor" : "Only the supervisor",
+ "Nur der Supervisor darf die Deadline ändern." : "Only the supervisor may change the deadline.",
+ "Nur der zuständige Manager" : "Only the responsible manager",
+ "Nur die Prio-Karte, nie die Subtasks" : "Only the Prio card, never the subtasks",
+ "Nur die Subtasks, nie die Prio-Karte selbst" : "Only the subtasks, never the Prio card itself",
+ "Nur die Team-Zusammensetzung" : "Only the team composition",
+ "Nur ein Update, nichts muss zwingend fertig werden" : "Just an update, nothing has to be finished",
+ "Nur eingetragene Themen werden besprochen — Agenda." : "Only topics that were entered get discussed — Agenda.",
+ "Nur eins von beiden zu setzen führt zu einer inkorrekten Darstellung in einer der Ansichten." : "Setting only one of the two leads to an incorrect display in one of the views.",
+ "Nur neue Ideen" : "Only new ideas",
+ "Nur per E-Mail an den Supervisor" : "Only by email to the supervisor",
+ "Nur wenn der Supervisor zustimmt" : "Only if the supervisor agrees",
+ "Ohne Assignee bleibt unklar, wer sie bearbeitet — Team Task Board." : "Without an assignee it's unclear who is working on it — Team Task Board.",
+ "Ohne Assignee sieht es keiner als „seins“ an — Team Task Board." : "Without an assignee, nobody sees it as “theirs” — Team Task Board.",
+ "Ohne EE bleibt „fertig“ Meinungssache — MyTask Board." : "Without an EE, “done” remains a matter of opinion — MyTask Board.",
+ "Ohne Zielwert nicht prüfbar." : "Not verifiable without a target value.",
+ "Ohne eigenes MyTask Board landet so etwas im Backlog des Team Task Boards." : "Without their own MyTask Board, something like that goes into the Team Task Board's Backlog.",
+ "PRIO PLAN Quiz" : "PRIO PLAN quiz",
+ "PRIO PLAN bestimmt die Spalten im Kanban Board." : "PRIO PLAN determines the columns in the Kanban board.",
+ "Persönliche Einzelaufgabe mit Frist — MyTask Board." : "A single personal task with a deadline — MyTask Board.",
+ "Persönliche Merkaufgabe mit Frist — MyTask Board." : "A personal reminder task with a deadline — MyTask Board.",
+ "Persönliche Merkaufgabe — MyTask Board." : "A personal reminder task — MyTask Board.",
+ "Persönliche Merkposten gehören ins eigene MyTask Board, nicht als neue Prio-Karte." : "Personal reminders belong in your own MyTask Board, not as a new Prio card.",
+ "Persönliches Nachhalten einer delegierten Aufgabe — MyTask Board." : "Personally keeping track of a delegated task — MyTask Board.",
+ "Persönliches Nachhalten einer einzelnen Sache — MyTask Board." : "Personally keeping track of a single thing — MyTask Board.",
+ "Persönliches Nachhalten — MyTask Board." : "Personal follow-up — MyTask Board.",
+ "Prio Board: Die Subtasks laufen aktiv, PRIO PLAN steht automatisch auf „This Week“." : "Prio Board: the subtasks are actively running, PRIO PLAN is automatically set to “This Week”.",
+ "Prioritäten fürs Quartal/Monat dürfen nie allein gesetzt werden — nur gemeinsam mit dem Supervisor." : "Priorities for the quarter/month must never be set alone — only together with the supervisor.",
+ "Projektbezug hin oder her: Es ist nur eine kurze Info — also ein Mini Task." : "Project link or not: it's only a quick piece of info — so a mini task.",
+ "Prüfbares Ergebnis mit konkretem Test." : "A verifiable result with a concrete test.",
+ "Quartalsplanung" : "Quarterly planning",
+ "Quartalsplanung ist immer eine gemeinsame Sache — Prio Board." : "Quarterly planning is always a joint effort — Prio Board.",
+ "Rainer soll dem Team Bescheid geben, dass das Büro morgen geschlossen ist." : "Rainer should let the team know that the office is closed tomorrow.",
+ "Rainer soll die Reisekostenabrechnungen des letzten Quartals prüfen — eine einmalige Aufgabe ohne Projekt." : "Rainer should review last quarter's travel expense reports — a one-off task with no project.",
+ "Rainer soll einen Vorschlag für eine neue Meeting-Struktur im Team ausarbeiten — keine Prio-Karte." : "Rainer should work out a proposal for a new meeting structure on the team — no Prio card.",
+ "Rainer soll erfahren, dass das Meeting auf Donnerstag verschoben ist." : "Rainer should find out that the meeting has been moved to Thursday.",
+ "Rein optische, nicht messbare Aussage." : "A purely visual, non-measurable statement.",
+ "Rein persönliche Aufgabe — MyTask Board." : "A purely personal task — MyTask Board.",
+ "Rein subjektiv, nicht überprüfbar." : "Purely subjective, not verifiable.",
+ "Reine Information an alle — Agendapunkt." : "Pure information for everyone — agenda point.",
+ "Schlechtes EE" : "Bad EE",
+ "Setup-Aufgabe im Team-Alltag — Team Task Board." : "A setup task in the team's daily routine — Team Task Board.",
+ "Sie bleiben auf „This Week“" : "They stay on “This Week”",
+ "Sie bleiben für immer offen" : "They stay open forever",
+ "Sie bleiben unverändert" : "They stay unchanged",
+ "Sie werden auf „This Quartal“ gesetzt" : "They are set to “This Quartal”",
+ "Sie werden automatisch gelöscht" : "They are deleted automatically",
+ "Sie werden automatisch geschlossen" : "They are closed automatically",
+ "Sie werden gelöscht" : "They are deleted",
+ "Sie werden zurück auf „This Month“ gesetzt" : "They are set back to “This Month”",
+ "Sie werden zurück auf „This Quartal“ gesetzt" : "They are set back to “This Quartal”",
+ "Sobald an den Subtasks gearbeitet wird, steht die Prio-Karte auf „in progress“." : "As soon as the subtasks are being worked on, the Prio card is “in progress”.",
+ "Sofort bei Anlage" : "Immediately when created",
+ "Sollte zeitnah geschlossen werden — MyTask Board." : "Should be closed promptly — MyTask Board.",
+ "Sonst zeigt die Karte in einer der beiden Ansichten nicht korrekt an" : "Otherwise the card isn't shown correctly in one of the two views",
+ "Spätestens beim Übergang in den Monatsplan" : "At the latest when moving into the monthly plan",
+ "Spätestens im Monatsplan ist die Deadline für jedes Projekt Pflicht." : "At the latest in the monthly plan, a deadline is mandatory for every project.",
+ "Standard-Sammelplatz nach der Quartalsplanung" : "Default collection spot after the quarterly planning",
+ "Statt die Subtasks auf „Today“ zu setzen, wird direkt die übergeordnete Prio-Karte dort eingeordnet." : "Instead of setting the subtasks to “Today”, the parent Prio card is placed there directly.",
+ "Statt eine Karte auf „closed“ zu setzen, wird sie einfach gelöscht, um Platz zu schaffen." : "Instead of setting a card to “closed”, it is simply deleted to make room.",
+ "Status done + PRIO PLAN For Review heißt: fertig aus Bearbeitersicht, Kontrolle steht noch aus." : "Status done + PRIO PLAN For Review means: finished from the assignee's point of view, the check is still pending.",
+ "Status und PRIO PLAN laufen bewusst unabhängig voneinander." : "Status and PRIO PLAN deliberately run independently of each other.",
+ "Status-Detektiv" : "Status detective",
+ "Stimmt diese Aussage? „Der Status einer Team-Task-Karte läuft unabhängig von PRIO PLAN.“" : "Is this statement true? “The status of a team task card runs independently of PRIO PLAN.”",
+ "Strategisches Quartalsprojekt — Prio Board." : "A strategic quarterly project — Prio Board.",
+ "Strategisches, mehrwöchiges Vorhaben — Prio Board." : "A strategic, multi-week undertaking — Prio Board.",
+ "Subjektiv, nicht überprüfbar." : "Subjective, not verifiable.",
+ "Svatava soll den neuen Termin in den Team-Kalender eintragen." : "Svatava should enter the new date into the team calendar.",
+ "Svatava soll die Unterlagen für den neuen Kollegen vorbereiten, der nächste Woche anfängt — ohne Projekt dahinter." : "Svatava should prepare the documents for the new colleague starting next week — with no project behind it.",
+ "Svatava soll die Weihnachtsfeier organisieren — das ist kein Prio-Board-Projekt." : "Svatava should organize the Christmas party — that's not a Prio Board project.",
+ "Svatava soll dir die E-Mail vom Steuerberater weiterleiten." : "Svatava should forward you the email from the tax advisor.",
+ "Svatava soll einen Entwurf für den Newsletter nächsten Monat schreiben, unabhängig von einem Projekt." : "Svatava should write a draft for next month's newsletter, independent of any project.",
+ "Sync-Fehler zwischen Status und PRIO PLAN — Team Task Board." : "Sync error between Status and PRIO PLAN — Team Task Board.",
+ "Technisch präzise, mit echtem Stabilitätsnachweis." : "Technically precise, with real proof of stability.",
+ "Technischer Einzelschritt im Tagesgeschäft eines Teams — Team Task Board." : "A technical single step in a team's day-to-day work — Team Task Board.",
+ "Technisches Projekt über mehrere Wochen — Prio Board." : "A technical project over several weeks — Prio Board.",
+ "Technisches Setup, in Stunden erledigt — Team Task Board." : "A technical setup, done in hours — Team Task Board.",
+ "This Month kommt direkt aus der Monatsplanung." : "This Month comes straight from the monthly planning.",
+ "This Month und This Quartal" : "This Month and This Quartal",
+ "This Month und This Quartal sind vor allem Prio-Board-Werte." : "This Month and This Quartal are mainly Prio Board values.",
+ "This Quartal ist der Ausgangspunkt direkt nach der Quartalsplanung." : "This Quartal is the starting point right after the quarterly planning.",
+ "This Quartal sagt nichts über den Fertigstellungsgrad aus." : "This Quartal says nothing about how far along something is.",
+ "This Week wird im wöchentlichen Manager-Meeting gesetzt." : "This Week is set in the weekly manager meeting.",
+ "Titel: „A/B-Test für neue Checkout-Seite durchführen“ — EE: „Test lief 2 Wochen, Ergebnis zeigt höhere Conversion, Gewinner-Variante live gestellt.“" : "Title: “Run an A/B test for the new checkout page” — EE: “Test ran for 2 weeks, result shows higher conversion, winning variant set live.”",
+ "Titel: „Automatisiertes Reporting für Vertriebszahlen aufbauen“ — EE: „Dashboard aktualisiert sich täglich automatisch, von 2 Vertriebsleitern getestet und bestätigt.“" : "Title: “Build automated reporting for sales figures” — EE: “Dashboard updates itself automatically every day, tested and confirmed by 2 sales leads.”",
+ "Titel: „Barrierefreiheit der Website verbessern“ — EE: „Alle Bilder haben Alt-Texte, Kontrastwerte erfüllen WCAG AA, mit Screenreader getestet.“" : "Title: “Improve website accessibility” — EE: “All images have alt texts, contrast values meet WCAG AA, tested with a screen reader.”",
+ "Titel: „Budget planen“ — EE: „Budget steht“" : "Title: “Plan budget” — EE: “Budget is done”",
+ "Titel: „CRM aufsetzen“ — EE: „CRM ist eingerichtet“" : "Title: “Set up CRM” — EE: “CRM is set up”",
+ "Titel: „Datenqualität verbessern“ — EE: „Daten sind sauberer“" : "Title: “Improve data quality” — EE: “Data is cleaner”",
+ "Titel: „Design überarbeiten“ — EE: „Design sieht moderner aus“" : "Title: “Rework design” — EE: “Design looks more modern”",
+ "Titel: „Feedback einholen“ — EE: „Feedback ist da“" : "Title: “Gather feedback” — EE: “Feedback is in”",
+ "Titel: „Firmenweite Passwortrichtlinie einführen“ — EE: „Richtlinie dokumentiert, per E-Mail kommuniziert, in ClickUp als Pflichtlektüre markiert.“" : "Title: “Introduce a company-wide password policy” — EE: “Policy documented, communicated by email, marked as required reading in ClickUp.”",
+ "Titel: „Freelancer-Vertragsvorlage aktualisieren“ — EE: „Neue Vorlage von Rechtsabteilung freigegeben, erster neuer Vertrag damit unterschrieben.“" : "Title: “Update freelancer contract template” — EE: “New template approved by the legal department, first new contract signed with it.”",
+ "Titel: „Google Ads Kampagne für neues Produkt starten“ — EE: „Kampagne live, erste 500 Klicks erreicht, CPC unter Zielwert von 0,80 €.“" : "Title: “Launch a Google Ads campaign for the new product” — EE: “Campaign live, first 500 clicks reached, CPC below the target of €0.80.”",
+ "Titel: „Interne Eskalationsroutine für Support-Fälle festlegen“ — EE: „Klare 3-Stufen-Routine dokumentiert, vom Support-Team im Testfall erfolgreich angewendet.“" : "Title: “Define an internal escalation routine for support cases” — EE: “Clear 3-step routine documented, successfully applied by the support team in a test case.”",
+ "Titel: „Interne Wissensdatenbank aufsetzen“ — EE: „Wiki live mit mind. 20 Artikeln, Team hat Zugriff, Feedback von 3 Testnutzern eingeholt.“" : "Title: “Set up an internal knowledge base” — EE: “Wiki live with at least 20 articles, team has access, feedback gathered from 3 test users.”",
+ "Titel: „Kampagne launchen“ — EE: „Kampagne läuft“" : "Title: “Launch campaign” — EE: “Campaign is running”",
+ "Titel: „Kundenreferenzen für die Website sammeln“ — EE: „5 schriftliche Referenzen mit Freigabe der Kunden liegen vor, auf der Website veröffentlicht.“" : "Title: “Collect customer references for the website” — EE: “5 written references with customer approval are in, published on the website.”",
+ "Titel: „Kundenservice verbessern“ — EE: „Kunden sind zufriedener“" : "Title: “Improve customer service” — EE: “Customers are happier”",
+ "Titel: „Kundenservice-Chat auf der Website integrieren“ — EE: „Chat-Widget live, erste 10 echte Anfragen beantwortet, Reaktionszeit unter 2 Minuten.“" : "Title: “Integrate a customer service chat on the website” — EE: “Chat widget live, first 10 real inquiries answered, response time under 2 minutes.”",
+ "Titel: „MVP-Launch für neue Marke“ — EE: „Landingpage live, Payment-Flow getestet, erste 100 Anmeldungen erreicht.“" : "Title: “MVP launch for new brand” — EE: “Landing page live, payment flow tested, first 100 sign-ups reached.”",
+ "Titel: „Marketing Sachen“ — EE: „Kampagne umsetzen“" : "Title: “Marketing stuff” — EE: “Implement campaign”",
+ "Titel: „Mitarbeiter schulen“ — EE: „Team ist geschult“" : "Title: “Train employees” — EE: “Team is trained”",
+ "Titel: „Mitarbeiter-Zufriedenheitsumfrage durchführen“ — EE: „Umfrage an alle verschickt, Rücklaufquote über 70 %, Ergebnisse als Report ans Management.“" : "Title: “Run an employee satisfaction survey” — EE: “Survey sent to everyone, response rate above 70%, results delivered as a report to management.”",
+ "Titel: „Neue Landingpage“ — EE: „Landingpage fertig“" : "Title: “New landing page” — EE: “Landing page finished”",
+ "Titel: „Neues CRM-System einführen“ — EE: „CRM ist für Vertrieb live, alle bestehenden Kontakte migriert, 3 Vertriebler geschult.“" : "Title: “Introduce a new CRM system” — EE: “CRM is live for sales, all existing contacts migrated, 3 sales reps trained.”",
+ "Titel: „Newsletter optimieren“ — EE: „Newsletter ist besser“" : "Title: “Optimize newsletter” — EE: “Newsletter is better”",
+ "Titel: „Newsletter-Anmeldeprozess überarbeiten“ — EE: „Neuer Flow live, Double-Opt-In funktioniert, Test-Anmeldung erfolgreich abgeschlossen.“" : "Title: “Rework the newsletter sign-up process” — EE: “New flow live, double opt-in works, test sign-up completed successfully.”",
+ "Titel: „Onboarding optimieren“ — EE: „Onboarding ist besser“" : "Title: “Optimize onboarding” — EE: “Onboarding is better”",
+ "Titel: „Onboarding-Video für neue Mitarbeiter erstellen“ — EE: „5-minütiges Video ist im Intranet veröffentlicht, von HR freigegeben, erste 3 neue Mitarbeiter haben es angeschaut.“" : "Title: “Create an onboarding video for new employees” — EE: “5-minute video is published on the intranet, approved by HR, first 3 new employees have watched it.”",
+ "Titel: „Prozess dokumentieren“ — EE: „Dokumentation ist fertig“" : "Title: “Document process” — EE: “Documentation is finished”",
+ "Titel: „Prozesse optimieren“ — EE: „Prozesse laufen besser“" : "Title: “Optimize processes” — EE: “Processes run better”",
+ "Titel: „Rabattcode-System im Shop einführen“ — EE: „Rabattcodes funktionieren im Checkout, 3 Testbestellungen erfolgreich mit Code abgeschlossen.“" : "Title: “Introduce a discount code system in the shop” — EE: “Discount codes work at checkout, 3 test orders completed successfully with a code.”",
+ "Titel: „Rechnungen aufräumen“ — EE: „Rechnungen sind aktuell“" : "Title: “Tidy up invoices” — EE: “Invoices are up to date”",
+ "Titel: „Rechnungsvorlage für neue Region anpassen“ — EE: „Vorlage enthält korrekte Steuersätze, von Buchhaltung freigegeben, erste Testrechnung erfolgreich verschickt.“" : "Title: “Adapt the invoice template for the new region” — EE: “Template contains the correct tax rates, approved by accounting, first test invoice sent successfully.”",
+ "Titel: „Recruiting verbessern“ — EE: „Wir haben mehr Bewerber“" : "Title: “Improve recruiting” — EE: “We have more applicants”",
+ "Titel: „Recruiting-Prozess für Entwickler überarbeiten“ — EE: „Neuer Prozess dokumentiert, erste 2 Kandidaten erfolgreich durchlaufen, Time-to-hire gemessen.“" : "Title: “Rework the recruiting process for developers” — EE: “New process documented, first 2 candidates successfully run through it, time-to-hire measured.”",
+ "Titel: „Reporting verbessern“ — EE: „Reports sehen besser aus“" : "Title: “Improve reporting” — EE: “Reports look better”",
+ "Titel: „Rückerstattungs-Prozess für Kunden dokumentieren“ — EE: „Klarer Ablauf steht in ClickUp Doc, vom Support-Team gegengelesen und freigegeben.“" : "Title: “Document the refund process for customers” — EE: “Clear process is in a ClickUp Doc, proofread and approved by the support team.”",
+ "Titel: „Rückmeldung zu neuem Logo-Entwurf geben“ — EE: „Feedback zu Farbwahl und Skalierbarkeit als Kommentar an der Karte hinterlassen.“" : "Title: “Give feedback on the new logo draft” — EE: “Feedback on color choice and scalability left as a comment on the card.”",
+ "Titel: „Server-Migration auf neuen Hosting-Anbieter“ — EE: „Alle Dienste laufen auf neuem Server, DNS umgestellt, 48h ohne Ausfall bestätigt.“" : "Title: “Server migration to a new hosting provider” — EE: “All services run on the new server, DNS switched, 48h without downtime confirmed.”",
+ "Titel: „Server-Sachen“ — EE: „alles läuft“" : "Title: “Server stuff” — EE: “everything's running”",
+ "Titel: „Sicherheit erhöhen“ — EE: „System ist sicherer“" : "Title: “Increase security” — EE: “System is more secure”",
+ "Titel: „Social Media“ — EE: „Posts sind online“" : "Title: “Social media” — EE: “Posts are online”",
+ "Titel: „Social-Media-Kalender für Q4 erstellen“ — EE: „Kalender mit allen Posts für Oktober–Dezember steht, von Marketing-Lead freigegeben.“" : "Title: “Create a social media calendar for Q4” — EE: “Calendar with all posts for October–December is done, approved by the marketing lead.”",
+ "Titel: „Struktur verbessern“ — EE: „alles ist übersichtlicher“" : "Title: “Improve structure” — EE: “everything is clearer”",
+ "Titel: „Support-Ticket-System evaluieren“ — EE: „Vergleich von 3 Anbietern liegt vor, Empfehlung inkl. Kostenschätzung an Supervisor geschickt.“" : "Title: “Evaluate a support ticket system” — EE: “Comparison of 3 vendors is ready, recommendation incl. cost estimate sent to the supervisor.”",
+ "Titel: „Support-Zeiten verkürzen“ — EE: „Support ist schneller“" : "Title: “Shorten support times” — EE: “Support is faster”",
+ "Titel: „Team-Event planen“ — EE: „Event war gut“" : "Title: “Plan team event” — EE: “Event was good”",
+ "Titel: „Tools konsolidieren“ — EE: „weniger Tools im Einsatz“" : "Title: “Consolidate tools” — EE: “fewer tools in use”",
+ "Titel: „Website verbessern“ — EE: „Website ist besser“" : "Title: “Improve website” — EE: “Website is better”",
+ "Titel: „Zahlungsanbieter Stripe für LATAM freischalten“ — EE: „Stripe live in LATAM, erste echte Transaktion verbucht, Refund-Flow getestet.“" : "Title: “Enable payment provider Stripe for LATAM” — EE: “Stripe live in LATAM, first real transaction booked, refund flow tested.”",
+ "Titel: „Zwei-Faktor-Authentifizierung einführen“ — EE: „2FA für alle Admin-Accounts aktiv, Anleitung im Wiki, 100 % der Admins haben es eingerichtet.“" : "Title: “Introduce two-factor authentication” — EE: “2FA active for all admin accounts, guide in the wiki, 100% of admins have set it up.”",
+ "Today gilt nur für Subtasks — Prio Board." : "Today applies only to subtasks — Prio Board.",
+ "Today ist für die Tagesplanung, keine Ablage — MyTask Board." : "Today is for daily planning, not a dumping ground — MyTask Board.",
+ "Today und For Review" : "Today and For Review",
+ "Today wird meist im Daily Stand-up aus Weekly gezogen." : "Today is usually pulled from Weekly in the daily stand-up.",
+ "Today's Worklist ist ausschließlich für Subtasks gedacht." : "Today's Worklist is meant exclusively for subtasks.",
+ "Today's Worklist ist explizit für Subtasks gedacht." : "Today's Worklist is explicitly meant for subtasks.",
+ "Today's Worklist ist im Prio Board ausschließlich für Subtasks gedacht." : "In the Prio Board, Today's Worklist is meant exclusively for subtasks.",
+ "Today's Worklist sticht farblich bewusst heraus, weil es der kürzeste Zeithorizont ist." : "Today's Worklist deliberately stands out in color because it is the shortest time horizon.",
+ "Today's Worklist und This Week" : "Today's Worklist and This Week",
+ "Today's Worklist, This Week, This Month, This Quartal — vier Werte." : "Today's Worklist, This Week, This Month, This Quartal — four values.",
+ "Tomas soll das Angebot von Anbieter X prüfen — ein Projekt steht nicht dahinter." : "Tomas should review the quote from vendor X — no project is behind it.",
+ "Tomas soll die Unterlagen für die Steuerprüfung zusammenstellen. Es gibt kein Projekt dazu." : "Tomas should put together the documents for the tax audit. There's no project for it.",
+ "Tomas soll dir die Datei mit den Q3-Zahlen weiterleiten, die er schon hat." : "Tomas should forward you the file with the Q3 figures that he already has.",
+ "Tomas soll drei Angebote für neue Bürostühle einholen und vergleichen, ohne Projektbezug." : "Tomas should get and compare three quotes for new office chairs, with no project link.",
+ "Tomas soll „kurz die Q3-Zahlen zusammenfassen“ — du bist unsicher, ob das ein Mini Task ist. Kein Projekt dahinter." : "Tomas should “quickly summarize the Q3 figures” — you're not sure whether that's a mini task. No project behind it.",
+ "Unehrlich markierte Punkte verwässern die Vorbereitung — Agenda." : "Dishonestly marked points dilute the preparation — Agenda.",
+ "Unklar, was „aktuell“ konkret bedeutet." : "Unclear what “up to date” concretely means.",
+ "Unvollständige Punkte bleiben ehrlich auf „NOT READY“ — Agenda." : "Incomplete points honestly stay on “NOT READY” — Agenda.",
+ "Verstößt gegen das WIP-Limit von 1 Karte — Team Task Board." : "Violates the WIP limit of 1 card — Team Task Board.",
+ "Verstößt gegen das WIP-Limit — Team Task Board." : "Violates the WIP limit — Team Task Board.",
+ "Verwässert den Fokus, WIP-Limit verletzt — Team Task Board." : "Dilutes focus, WIP limit violated — Team Task Board.",
+ "Vollständig abgeschlossen und geprüft — „closed“." : "Completely finished and reviewed — “closed”.",
+ "Vollständig abgeschlossen — „closed“." : "Completely finished — “closed”.",
+ "Vollständige, messbare Abdeckung." : "Full, measurable coverage.",
+ "Vor der Neuplanung wird alles zurück auf This Quartal gesetzt und neu evaluiert." : "Before the new planning, everything is set back to This Quartal and re-evaluated.",
+ "WIP-Limit: maximal 1 Karte gleichzeitig auf „in progress“." : "WIP limit: at most 1 card on “in progress” at the same time.",
+ "Wann findet das Weekly Manager Meeting laut Guide statt?" : "According to the guide, when does the Weekly Manager Meeting take place?",
+ "Wann wird im Prio Board für ein Projekt zum ersten Mal eine Deadline Pflicht?" : "When does a deadline first become mandatory for a project in the Prio Board?",
+ "Wartet auf Antwort — „blocked“." : "Waiting for an answer — “blocked”.",
+ "Wartet auf eine Freigabe — „blocked“." : "Waiting for an approval — “blocked”.",
+ "Wartet auf eine Voraussetzung — „blocked“." : "Waiting for a prerequisite — “blocked”.",
+ "Wartet auf eine andere Person — „blocked“." : "Waiting for another person — “blocked”.",
+ "Wartet auf externe Zugangsdaten — „blocked“." : "Waiting for external access credentials — “blocked”.",
+ "Warum sollte man beim Fertigstellen im Team Task Board sowohl Status als auch PRIO PLAN setzen?" : "Why should you set both Status and PRIO PLAN when finishing in the Team Task Board?",
+ "Was bedeutet PRIO PLAN „This Quartal“ NICHT?" : "What does PRIO PLAN “This Quartal” NOT mean?",
+ "Was gruppiert die Spalten im Kanban Board View des Team Task Boards?" : "What groups the columns in the Team Task Board's Kanban Board View?",
+ "Was ist das Ziel des Weekly Manager Meetings, verglichen mit Quartal/Monat?" : "What is the goal of the Weekly Manager Meeting compared to the quarter/month?",
+ "Was passiert mit Projekten auf „This Week“, wenn die Monatsplanung beginnt?" : "What happens to projects on “This Week” when the monthly planning begins?",
+ "Was passiert mit Projekten, die auf „This Week“ oder „This Month“ stehen, wenn die Quartalsplanung beginnt?" : "What happens to projects that are on “This Week” or “This Month” when the quarterly planning begins?",
+ "Was passiert mit nicht abgeschlossenen Projekten in der Quartalsplanung?" : "What happens to unfinished projects in the quarterly planning?",
+ "Was wird im Rückblick der Quartalsplanung gemeinsam mit dem Supervisor besprochen?" : "What is discussed together with the supervisor in the look back of the quarterly planning?",
+ "Was wurde fertig, was nicht, und warum" : "What got finished, what didn't, and why",
+ "Was zeigt die kurze zeitliche Reihenfolge der Prio-Board-Werte (Quartal → Monat → Woche → Today)?" : "What does the short time sequence of the Prio Board values (quarter → month → week → Today) show?",
+ "Weder Titel noch EE sagen, worum es konkret geht." : "Neither the title nor the EE says what it's concretely about.",
+ "Weekly Manager Meeting" : "Weekly Manager Meeting",
+ "Weekly sammelt alles, was diese Woche dran ist, ohne festen Tag." : "Weekly collects everything due this week, with no fixed day.",
+ "Welche Farbe hat „Today's Worklist“ im Guide typischerweise, im Vergleich zu den anderen Prio-Board-Werten?" : "Which color does “Today's Worklist” typically have in the guide, compared with the other Prio Board values?",
+ "Welche PRIO PLAN Werte sind im MyTask Board eher selten relevant?" : "Which PRIO PLAN values are rarely relevant in the MyTask Board?",
+ "Welcher PRIO PLAN Wert im Prio Board bedeutet: „nur für Subtasks, nie für die Prio-Karte selbst“?" : "Which PRIO PLAN value in the Prio Board means: “only for subtasks, never for the Prio card itself”?",
+ "Welcher PRIO-PLAN-Wert im Prio Board ist bei Status „in progress“ automatisch gesetzt?" : "Which PRIO PLAN value in the Prio Board is set automatically when the status is “in progress”?",
+ "Welcher Wert im Team Task Board ist NICHT gleichzeitig ein Wert im Prio Board?" : "Which value in the Team Task Board is NOT also a value in the Prio Board?",
+ "Welches Board?" : "Which board?",
+ "Welches Feld zeigt bei einer Team-Task-Karte als kleines Badge an, unabhängig von der Spalte?" : "Which field is shown as a small badge on a team task card, independent of the column?",
+ "Welches Meeting setzt PRIO PLAN im Prio Board auf „This Month“?" : "Which meeting sets PRIO PLAN in the Prio Board to “This Month”?",
+ "Welches Meeting setzt PRIO PLAN im Prio Board auf „This Quartal“?" : "Which meeting sets PRIO PLAN in the Prio Board to “This Quartal”?",
+ "Welches Meeting setzt PRIO PLAN im Prio Board auf „This Week“?" : "Which meeting sets PRIO PLAN in the Prio Board to “This Week”?",
+ "Welches Meeting zieht Team-Task-Karten von „Weekly“ auf „Today“?" : "Which meeting pulls team task cards from “Weekly” to “Today”?",
+ "Wer darf die Deadline einer Prio-Karte im Monatsplan ändern?" : "Who may change the deadline of a Prio card in the monthly plan?",
+ "Wer schlägt in der Monatsplanung vor, welche Projekte in den nächsten 4 Wochen bearbeitet werden?" : "Who proposes in the monthly planning which projects will be worked on in the next 4 weeks?",
+ "Wer setzt im Team Task Board eine Karte final von „For Review“ auf geschlossen?" : "Who finally moves a card from “For Review” to closed in the Team Task Board?",
+ "Wie im Quartal wird zuerst alles auf This Month zurückgezogen." : "As in the quarter, everything is first pulled back to This Month.",
+ "Wie viele PRIO PLAN Werte hat das Feld im Prio Board insgesamt?" : "How many PRIO PLAN values does the field have in the Prio Board in total?",
+ "Wie viele PRIO PLAN Werte hat das Feld im Team Task Board insgesamt?" : "How many PRIO PLAN values does the field have in the Team Task Board in total?",
+ "Wie viele Projekte stehen laut Guide üblicherweise am Ende der Quartalsplanung im Prio Board?" : "According to the guide, how many projects are usually in the Prio Board at the end of the quarterly planning?",
+ "Wiederholt den Titel, ohne zu sagen, was „fertig“ bedeutet." : "Repeats the title without saying what “done” means.",
+ "Wiederholt nur den Titel — „besser“ ist nicht messbar." : "Only repeats the title — “better” isn't measurable.",
+ "Wiederholt nur den Titel, kein zusätzliches Kriterium." : "Only repeats the title, no additional criterion.",
+ "Wiederkehrender Routine-Check im Team — klassischer Team-Task-Board-Fall." : "A recurring routine check in the team — a classic Team Task Board case.",
+ "Wiederkehrender Routine-Check — Team Task Board." : "A recurring routine check — Team Task Board.",
+ "Wird aktiv bearbeitet — „in progress“." : "Being actively worked on — “in progress”.",
+ "Wird gerade geklärt bzw. besprochen — „in progress“." : "Is being clarified or discussed right now — “in progress”.",
+ "Wird gerade geklärt — „in progress“." : "Is being clarified right now — “in progress”.",
+ "Wo werden im Weekly Manager Meeting Blocker und Hilfebedarf angesprochen?" : "Where are blockers and requests for help raised in the Weekly Manager Meeting?",
+ "Wofür steht „Backlog“ im Team Task Board vor allem?" : "What is “Backlog” in the Team Task Board mainly for?",
+ "Wofür steht „For Review“ im Team Task Board?" : "What does “For Review” stand for in the Team Task Board?",
+ "closed erst, wenn Ergebnis dokumentiert und Folgeaufgabe ausgelagert ist — Agenda." : "closed only once the result is documented and the follow-up task is spun out — Agenda.",
+ "„Affiliate-Programm für Q4 aufbauen“" : "“Build an affiliate program for Q4”",
+ "„Aufgabe ist aus Sicht des Bearbeiters fertig (Status: done) und wartet auf Kontrolle durch den Supervisor“ — welcher Wert (Team Task Board)?" : "“The task is finished from the assignee's point of view (status: done) and is waiting for the supervisor's check” — which value (Team Task Board)?",
+ "„Aus Weekly rausgezogen, sobald jemand die Aufgabe heute angehen soll“ — welcher Wert (Team Task Board)?" : "“Pulled out of Weekly as soon as someone should tackle the task today” — which value (Team Task Board)?",
+ "„Automatisierung der Rechnungsstellung aufbauen“" : "“Build invoicing automation”",
+ "„Besser“ ist keine messbare Aussage." : "“Better” is not a measurable statement.",
+ "„Besser“ ist subjektiv, kein Prüfkriterium." : "“Better” is subjective, not a verification criterion.",
+ "„Brainstorming: Wie erhöhen wir die Anmeldequote im Onboarding?“" : "“Brainstorming: How do we increase the sign-up rate in onboarding?”",
+ "„DNS-Einträge für neue Subdomain setzen“" : "“Set DNS records for the new subdomain”",
+ "„Diskussion: Sollten wir den Bürostandort wechseln?“" : "“Discussion: Should we change the office location?”",
+ "„Eigenen Jahresurlaub für Q4 eintragen“" : "“Enter your own annual leave for Q4”",
+ "„Employer-Branding-Kampagne für die nächsten 2 Monate“" : "“Employer branding campaign for the next 2 months”",
+ "„Erinnerung: Laptop-Versicherung erneuern“" : "“Reminder: renew laptop insurance”",
+ "„Expansion nach Region LATAM vorbereiten“" : "“Prepare expansion into the LATAM region”",
+ "„Feedback zu meiner Präsentation vom letzten Quartalsmeeting“" : "“Feedback on my presentation from the last quarterly meeting”",
+ "„Feedback zur eigenen Präsentation vom letzten Meeting einholen“" : "“Get feedback on your own presentation from the last meeting”",
+ "„Feedback zur neuen Reisekostenrichtlinie“" : "“Feedback on the new travel expense policy”",
+ "„Fehlerhafte Weiterleitung auf der Landingpage beheben“" : "“Fix the faulty redirect on the landing page”",
+ "„Flugtickets für Konferenz in Prag buchen“" : "“Book flight tickets for the conference in Prague”",
+ "„Freigabe für das neue Gehaltsmodell im Vertrieb“" : "“Approval for the new salary model in sales”",
+ "„Freigabe für neuen Affiliate-Vertrag mit Partner X“" : "“Approval for new affiliate contract with partner X”",
+ "„Für diese Woche priorisiert, gesetzt im Weekly Manager Meeting“ — welcher Wert (Prio Board)?" : "“Prioritized for this week, set in the Weekly Manager Meeting” — which value (Prio Board)?",
+ "„Für diesen Monat eingeplant, aus der Monatsplanung“ — welcher Wert (Prio Board)?" : "“Scheduled for this month, from the monthly planning” — which value (Prio Board)?",
+ "„Gut“ ist subjektiv und lässt sich vorher gar nicht als Ziel festlegen." : "“Good” is subjective and can't be set as a goal beforehand.",
+ "„Info: Neuer Zahlungsanbieter für DACH-Region ab nächster Woche live“" : "“Info: New payment provider for the DACH region live from next week”",
+ "„Internes Wissensmanagement-System einführen“" : "“Introduce an internal knowledge management system”",
+ "„Kaputten Link im Newsletter-Template reparieren“" : "“Fix the broken link in the newsletter template”",
+ "„Kompletten Firmen-Webauftritt relaunchen (Laufzeit: 3 Monate)“" : "“Relaunch the entire company web presence (runtime: 3 months)”",
+ "„Kundenliste bereinigen“ wird als Agendapunkt eingetragen, obwohl das ein Task ist, keine Diskussion." : "“Clean up customer list” is entered as an agenda point even though it's a task, not a discussion.",
+ "„MVP-Launch für neue Marke“" : "“MVP launch for new brand”",
+ "„Migration auf neue Zahlungsplattform“" : "“Migration to a new payment platform”",
+ "„Monatlicher Server-Health-Check“" : "“Monthly server health check”",
+ "„Nachfassen, ob Lucie das Onboarding-Dokument aktualisiert hat“" : "“Follow up on whether Lucie has updated the onboarding document”",
+ "„Neue Preisstruktur für alle Produkte entwickeln“" : "“Develop a new pricing structure for all products”",
+ "„Neuen Mitarbeiter-Laptop einrichten“" : "“Set up a new employee laptop”",
+ "„Neues CRM-System für den Vertrieb einführen (geplante Laufzeit: ein Quartal)“" : "“Introduce a new CRM system for sales (planned runtime: one quarter)”",
+ "„Onboarding-Prozess für neue Mitarbeiter überarbeiten“" : "“Revise the onboarding process for new employees”",
+ "„Passwort-Manager-Zugänge für neues Teammitglied einrichten“" : "“Set up password manager access for a new team member”",
+ "„Prüfen, ob die Gehaltsabrechnung für den neuen Mitarbeiter korrekt war“" : "“Check whether the payslip for the new employee was correct”",
+ "„Rechnung Nr. 4021 von Anbieter Y prüfen und freigeben“" : "“Check and approve invoice no. 4021 from vendor Y”",
+ "„Rechnung von Hosting-Anbieter für Q3 prüfen“" : "“Check the hosting provider's invoice for Q3”",
+ "„Redesign des kompletten Checkout-Flows“" : "“Redesign the entire checkout flow”",
+ "„Rückmeldung vom Steuerberater zur Jahresabschluss-Frage einholen“" : "“Get a reply from the tax advisor on the year-end closing question”",
+ "„Rückmeldung von Anbieter X zum neuen Angebot einholen“" : "“Get a reply from vendor X on the new quote”",
+ "„Rückmeldung zum unterschriebenen Mietvertrag fürs neue Büro abwarten“" : "“Wait for a reply on the signed lease for the new office”",
+ "„SSL-Zertifikat für die Shop-Domain erneuern“" : "“Renew the SSL certificate for the shop domain”",
+ "„Sammelbecken für alle Aufgaben, die diese Woche grundsätzlich anfallen, noch nicht auf einen Tag festgelegt“ — welcher Wert (Team Task Board)?" : "“Collection pool for all tasks that generally come up this week, not yet pinned to a day” — which value (Team Task Board)?",
+ "„Sollen wir das Homeoffice-Modell auf 3 Tage pro Woche ausweiten?“" : "“Should we extend the home office model to 3 days per week?”",
+ "„Sollen wir das Marketing-Budget für Q3 um 15 % erhöhen?“" : "“Should we increase the marketing budget for Q3 by 15%?”",
+ "„Sollen wir eine vierte Kernpriorität fürs Quartal aufnehmen?“" : "“Should we add a fourth core priority for the quarter?”",
+ "„Sollen wir künftig 4-Tage-Wochen testen?“" : "“Should we test 4-day weeks going forward?”",
+ "„Sollen wir zusätzliches Budget für Recruiting freigeben?“" : "“Should we release additional budget for recruiting?”",
+ "„Standard-Sammelplatz aus der Quartalsplanung, noch nicht auf Monat oder Woche heruntergebrochen“ — welcher Wert (Prio Board)?" : "“Default collection spot from the quarterly planning, not yet broken down to month or week” — which value (Prio Board)?",
+ "„TES Prague 2026 organisieren“" : "“Organize TES Prague 2026”",
+ "„Termin beim Wirtschaftsprüfer vereinbaren“" : "“Schedule an appointment with the auditor”",
+ "„Today's Worklist“ ist nur für Subtasks, nie für die Prio-Karte selbst — Prio Board." : "“Today's Worklist” is only for subtasks, never for the Prio card itself — Prio Board.",
+ "„Today's Worklist“ wird als allgemeine Ablage für alles benutzt, was irgendwann mal anfällt." : "“Today's Worklist” is used as a general dumping ground for everything that comes up at some point.",
+ "„Vertrag von X unterschreiben lassen“" : "“Get the contract signed by X”",
+ "„Visum für Geschäftsreise nach Brasilien beantragen“" : "“Apply for a visa for a business trip to Brazil”",
+ "„Wöchentlicher Datenbank-Backup-Check“" : "“Weekly database backup check”",
+ "„Wöchentlicher Uptime-Check der Hauptwebsite“" : "“Weekly uptime check of the main website”",
+ "„Zugangsdaten für neues Tool im Team anlegen“" : "“Set up access credentials for the new tool on the team”",
+ "„Zugangsdaten-Reset für ausgeschiedenen Mitarbeiter durchführen“" : "“Perform a credentials reset for a departed employee”",
+ "„closed“ setzen darf nur der Supervisor — Prio Board." : "Only the supervisor may set “closed” — Prio Board."
+};
+
+  const L = () => (document.documentElement.lang === 'en' ? 'en' : 'de');
+  const T = (k, vars) => {
+    let s = (I18N[L()] && I18N[L()][k]) || (I18N.de && I18N.de[k]) || k;
+    if (vars) Object.keys(vars).forEach(v => { s = s.split('{' + v + '}').join(vars[v]); });
+    return s;
+  };
+  const GT = (s) => (L() === 'en' && Object.prototype.hasOwnProperty.call(P2L_EN, s)) ? P2L_EN[s] : s;
+
   const hub = document.getElementById('p2lHub');
   const quizWrap = document.getElementById('p2lQuiz');
   const titleEl = document.getElementById('p2lTitle');
@@ -8010,11 +8741,13 @@ const I18N = {
       if (has) goldCount++;
       if (el) el.textContent = has ? '🥇' : '';
     });
+    const all = goldCount === GAME_IDS.length;
     if (progressLine) {
-      progressLine.textContent = `🥇 ${goldCount}/${GAME_IDS.length} Gold-Medaillen` + (goldCount < GAME_IDS.length ? ' — spiel eine Runde ohne Fehler, um eine Medaille zu holen.' : '.');
+      progressLine.textContent = T('p2l.progress.line', {g: goldCount, t: GAME_IDS.length}) + T(all ? 'p2l.progress.done' : 'p2l.progress.more');
     }
     if (masterBanner) {
-      masterBanner.style.display = (goldCount === GAME_IDS.length) ? 'block' : 'none';
+      masterBanner.innerHTML = T('p2l.master', {t: GAME_IDS.length});
+      masterBanner.style.display = all ? 'block' : 'none';
     }
     return goldCount;
   }
@@ -8024,25 +8757,67 @@ const I18N = {
   let currentIndex = 0;
   let score = 0;
   let shuffledOptions = [];
+  let resultState = null;
+
+  function updateProgress(){
+    progressEl.textContent = T('p2l.progress', {n: currentIndex + 1, total: currentQuestions.length, s: score});
+  }
+  function updateNextLabel(){
+    nextBtn.textContent = T(currentIndex === currentQuestions.length - 1 ? 'p2l.seeresult' : 'p2l.next');
+  }
+  function fillResult(){
+    if (!resultState) return;
+    scoreText.textContent = `${resultState.score} / ${resultState.total}`;
+    const pct = resultState.score / resultState.total;
+    resultMsg.textContent = T(pct === 1 ? 'p2l.res.perfect' : pct >= 0.7 ? 'p2l.res.strong' : pct >= 0.4 ? 'p2l.res.start' : 'p2l.res.again');
+    if (resultState.medal) {
+      resultMedal.style.display = 'block';
+      resultMedal.textContent = T('p2l.medal.' + resultState.medal, {t: GAME_IDS.length});
+    } else {
+      resultMedal.style.display = 'none';
+    }
+  }
+
+  function refreshLang(){
+    backBtn.textContent = T('p2l.back');
+    retryBtn.textContent = T('p2l.retry');
+    toHubBtn.textContent = T('p2l.tohub');
+    if (currentGameId) {
+      titleEl.textContent = GT(P2L_GAMES[currentGameId].title);
+      if (resultEl.style.display === 'block') {
+        fillResult();
+      } else if (currentQuestions.length) {
+        const q = currentQuestions[currentIndex];
+        questionEl.textContent = GT(q.q);
+        const btns = optionsEl.querySelectorAll('.p2l-option');
+        shuffledOptions.forEach((o, i) => { if (btns[i]) btns[i].textContent = GT(o.text); });
+        if (explainEl.style.display !== 'none') explainEl.textContent = GT(q.explain);
+        updateProgress();
+        if (nextBtn.style.display !== 'none') updateNextLabel();
+      }
+    }
+    renderMedals();
+  }
 
   function startGame(gameId){
     currentGameId = gameId;
     currentIndex = 0;
     score = 0;
+    resultState = null;
     const pool = P2L_GAMES[gameId].questions;
     currentQuestions = shuffle(pool).slice(0, 10);
     hub.style.display = 'none';
     quizWrap.style.display = 'block';
     resultEl.style.display = 'none';
     questionCard.style.display = 'block';
-    titleEl.textContent = P2L_GAMES[gameId].title;
+    titleEl.textContent = GT(P2L_GAMES[gameId].title);
     renderQuestion();
   }
 
   function renderQuestion(){
     const q = currentQuestions[currentIndex];
-    progressEl.textContent = `Frage ${currentIndex + 1}/${currentQuestions.length} · Punkte: ${score}`;
-    questionEl.textContent = q.q;
+    updateProgress();
+    questionEl.textContent = GT(q.q);
     explainEl.style.display = 'none';
     nextBtn.style.display = 'none';
     optionsEl.innerHTML = '';
@@ -8051,7 +8826,7 @@ const I18N = {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'p2l-option';
-      btn.textContent = opt.text;
+      btn.textContent = GT(opt.text);
       btn.addEventListener('click', () => selectAnswer(i));
       optionsEl.appendChild(btn);
     });
@@ -8068,11 +8843,11 @@ const I18N = {
     } else {
       score++;
     }
-    explainEl.textContent = q.explain;
+    explainEl.textContent = GT(q.explain);
     explainEl.style.display = 'block';
     nextBtn.style.display = 'inline-block';
-    nextBtn.textContent = (currentIndex === currentQuestions.length - 1) ? 'Ergebnis ansehen →' : 'Weiter →';
-    progressEl.textContent = `Frage ${currentIndex + 1}/${currentQuestions.length} · Punkte: ${score}`;
+    updateNextLabel();
+    updateProgress();
   }
 
   nextBtn && nextBtn.addEventListener('click', () => {
@@ -8087,31 +8862,19 @@ const I18N = {
   function showResult(){
     questionCard.style.display = 'none';
     resultEl.style.display = 'block';
-    scoreText.textContent = `${score} / ${currentQuestions.length}`;
-    const pct = score / currentQuestions.length;
-    let msg;
-    if (pct === 1) msg = 'Perfekt! Du kennst die Regeln in- und auswendig.';
-    else if (pct >= 0.7) msg = 'Stark! Nur Kleinigkeiten fehlen noch.';
-    else if (pct >= 0.4) msg = 'Guter Start — ein Blick zurück in den Guide lohnt sich.';
-    else msg = 'Zeit für eine Wiederholung — schau dir die passende Board-Seite noch mal an.';
-    resultMsg.textContent = msg;
-
-    resultMedal.style.display = 'none';
+    let medal = null;
     if (score === currentQuestions.length) {
       const medals = loadMedals();
       if (!medals[currentGameId]) {
         medals[currentGameId] = true;
         saveMedals(medals);
-        const goldCount = renderMedals();
-        resultMedal.style.display = 'block';
-        resultMedal.textContent = (goldCount === GAME_IDS.length)
-          ? '🏆 0 Fehler — Gold-Medaille geholt! Und damit hast du jetzt in allen 6 Spielen Gold: Gold Member / MASTER!'
-          : '🥇 0 Fehler — Gold-Medaille für dieses Spiel geholt!';
+        medal = (renderMedals() === GAME_IDS.length) ? 'all' : 'one';
       } else {
-        resultMedal.style.display = 'block';
-        resultMedal.textContent = '🥇 0 Fehler — diese Gold-Medaille hast du schon. Stark gespielt!';
+        medal = 'have';
       }
     }
+    resultState = { score: score, total: currentQuestions.length, medal: medal };
+    fillResult();
   }
 
   document.querySelectorAll('.p2l-game-card').forEach(card => {
@@ -8120,10 +8883,12 @@ const I18N = {
   backBtn && backBtn.addEventListener('click', () => { quizWrap.style.display = 'none'; hub.style.display = ''; renderMedals(); });
   toHubBtn && toHubBtn.addEventListener('click', () => { quizWrap.style.display = 'none'; hub.style.display = ''; renderMedals(); });
   retryBtn && retryBtn.addEventListener('click', () => startGame(currentGameId));
+  document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', refreshLang));
 
-  renderMedals();
+  refreshLang();
 })();
 </script>
+
 
 </body>
 </html>
