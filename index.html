@@ -2366,14 +2366,14 @@
           <span class="sv-num">3</span>
           <div>
             <h4><span data-i18n="mytask.rules.3.h">Tages-Priorisierung</span> <span class="pill on" style="margin-left:4px;" data-i18n="prio.n3.badge">Pflicht</span></h4>
-            <p data-i18n="mytask.rules.3.p">Am besten am Vorabend — <b>nimm dir abends 10 Minuten Zeit für die Planung des nächsten Tages</b>: aus der Wochenauswahl bestimmst du, was am Folgetag dran ist — PRIO PLAN auf "Today's Worklist". <b>Maximal ca. 10 Aufgaben</b> — sonst wird "Today" selbst wieder zur Ablage statt zur echten Tagesplanung.</p>
+            <p data-i18n="mytask.rules.3.p"><b>Idealerweise bis zum Ende jedes Arbeitstags</b> aktualisierst du dein MyTask Board: Erledigtes auf <b>DONE</b> setzen und die Aufgaben für den Folgetag einplanen (nimm dir dafür 10 Minuten). <b>Spätestens bis 9:00 Uhr</b> muss die letzte Aktualisierung erledigt und dein Tagesplan im Board sein. Aus der Wochenauswahl bestimmst du, was dran ist — PRIO PLAN auf "Today's Worklist". <b>Maximal ca. 10 Aufgaben</b> — sonst wird "Today" selbst wieder zur Ablage statt zur echten Tagesplanung.</p>
           </div>
         </div>
         <div class="step-v">
           <span class="sv-num">4</span>
           <div>
             <h4><span data-i18n="mytask.rules.4.h">Prioritätenbox befüllen</span> <span class="pill on" style="margin-left:4px;" data-i18n="prio.n3.badge">Pflicht</span></h4>
-            <p data-i18n="mytask.rules.4.p">Alle "Today's Worklist"-Aufgaben schiebst du zusätzlich in ClickUps native Prioritäten-Box (Personal Priorities). <b>Mindestens die obersten drei Positionen müssen stimmen</b> — genau in dieser Reihenfolge arbeitest du sie ab. Die Top 3 setzt du auf <b>Platz 1–3</b>; die restlichen Tagesaufgaben bleiben darunter, ohne feste Reihenfolge. <b>Befülle die Box jeden Abend neu</b> und entferne dabei erledigte oder nicht mehr eingeplante Aufgaben.</p>
+            <p data-i18n="mytask.rules.4.p">Alle "Today's Worklist"-Aufgaben schiebst du zusätzlich in ClickUps native Prioritäten-Box (Personal Priorities). <b>Mindestens die obersten drei Positionen müssen stimmen</b> — genau in dieser Reihenfolge arbeitest du sie ab. Die Top 3 setzt du auf <b>Platz 1–3</b>; die restlichen Tagesaufgaben bleiben darunter, ohne feste Reihenfolge. <b>Befülle die Box idealerweise jeden Abend neu, spätestens bis 9:00 Uhr,</b> und entferne dabei erledigte oder nicht mehr eingeplante Aufgaben.</p>
           </div>
         </div>
         <div class="step-v">
@@ -3079,6 +3079,7 @@
           <ul>
             <li data-i18n="rules.routine.am1">Inbox durchgehen: neue Erwähnungen, Zuweisungen und Rückfragen</li>
             <li data-i18n="rules.routine.am2">Mini Tasks direkt erledigen und als erledigt markieren</li>
+            <li data-i18n="rules.routine.am4">Spätestens bis 9:00 Uhr: Tagesplan fertigstellen — Neues vom Abend und aus der Nacht einarbeiten</li>
             <li data-i18n="rules.routine.am3">Today's Worklist und Prioritätenbox prüfen — dann in dieser Reihenfolge abarbeiten</li>
           </ul>
         </div>
@@ -3088,7 +3089,7 @@
             <li data-i18n="rules.routine.pm1">Inbox auf null — was noch nicht klärbar ist, pausieren</li>
             <li data-i18n="rules.routine.pm2">Alle Rückfragen beantworten, bevor sie älter als 24 Stunden werden</li>
             <li data-i18n="rules.routine.pm3">Status der eigenen Karten aktualisieren (in progress, blocked, done)</li>
-            <li data-i18n="rules.routine.pm4">Den nächsten Tag planen (10 Minuten): Today's Worklist für morgen setzen, maximal ca. 10 Aufgaben</li>
+            <li data-i18n="rules.routine.pm4">Idealerweise bis zum Ende des Arbeitstags: Erledigtes auf DONE setzen und den nächsten Tag planen (10 Minuten) — Today's Worklist für morgen setzen, maximal ca. 10 Aufgaben</li>
             <li data-i18n="rules.routine.pm5">Prioritätenbox neu befüllen: Top 3 auf Platz 1–3, der Rest darunter — Erledigtes und nicht mehr Eingeplantes entfernen</li>
           </ul>
         </div>
@@ -3267,7 +3268,7 @@
 
 <footer>
   <span data-i18n="footer.line">ClickUp Board-Guide · interne Referenz · nur Beschreibung, keine Steuerung von ClickUp</span>
-  <span class="footer-version" data-i18n="footer.version">Version 1.02 · Zuletzt aktualisiert: 23. Dezember 2026</span>
+  <span class="footer-version" data-i18n="footer.version">Version 1.03 · Zuletzt aktualisiert: 25. Dezember 2026</span>
 </footer>
 
 <script>
@@ -3527,7 +3528,7 @@ const I18N = {
   "field.subtasks": "Subtasks",
   "field.titel": "Titel",
   "footer.line": "ClickUp Board-Guide · interne Referenz · nur Beschreibung, keine Steuerung von ClickUp",
-  "footer.version": "Version 1.02 · Zuletzt aktualisiert: 23. Dezember 2026",
+  "footer.version": "Version 1.03 · Zuletzt aktualisiert: 25. Dezember 2026",
   "inout.no": "✕ GEHÖRT NICHT REIN",
   "inout.yes": "✓ GEHÖRT REIN",
   "mytask.01.ex": "\"Vertrag von X unterschreiben lassen\"",
@@ -3582,9 +3583,9 @@ const I18N = {
   "mytask.rules.2.h": "Wochen-Priorisierung",
   "mytask.rules.2.p": "Einmal wöchentlich legst du aus dem Gesamtbestand fest, was diese Woche dran ist — Feld \"📆 >>> PRIO PLAN<<<\" auf \"This Week\".",
   "mytask.rules.3.h": "Tages-Priorisierung",
-  "mytask.rules.3.p": "Am besten am Vorabend — <b>nimm dir abends 10 Minuten Zeit für die Planung des nächsten Tages</b>: aus der Wochenauswahl bestimmst du, was am Folgetag dran ist — PRIO PLAN auf \"Today's Worklist\". <b>Maximal ca. 10 Aufgaben</b> — sonst wird \"Today\" selbst wieder zur Ablage statt zur echten Tagesplanung.",
+  "mytask.rules.3.p": "<b>Idealerweise bis zum Ende jedes Arbeitstags</b> aktualisierst du dein MyTask Board: Erledigtes auf <b>DONE</b> setzen und die Aufgaben für den Folgetag einplanen (nimm dir dafür 10 Minuten). <b>Spätestens bis 9:00 Uhr</b> muss die letzte Aktualisierung erledigt und dein Tagesplan im Board sein. Aus der Wochenauswahl bestimmst du, was dran ist — PRIO PLAN auf \"Today's Worklist\". <b>Maximal ca. 10 Aufgaben</b> — sonst wird \"Today\" selbst wieder zur Ablage statt zur echten Tagesplanung.",
   "mytask.rules.4.h": "Prioritätenbox befüllen",
-  "mytask.rules.4.p": "Alle \"Today's Worklist\"-Aufgaben schiebst du zusätzlich in ClickUps native Prioritäten-Box (Personal Priorities). <b>Mindestens die obersten drei Positionen müssen stimmen</b> — genau in dieser Reihenfolge arbeitest du sie ab. Die Top 3 setzt du auf <b>Platz 1–3</b>; die restlichen Tagesaufgaben bleiben darunter, ohne feste Reihenfolge. <b>Befülle die Box jeden Abend neu</b> und entferne dabei erledigte oder nicht mehr eingeplante Aufgaben.",
+  "mytask.rules.4.p": "Alle \"Today's Worklist\"-Aufgaben schiebst du zusätzlich in ClickUps native Prioritäten-Box (Personal Priorities). <b>Mindestens die obersten drei Positionen müssen stimmen</b> — genau in dieser Reihenfolge arbeitest du sie ab. Die Top 3 setzt du auf <b>Platz 1–3</b>; die restlichen Tagesaufgaben bleiben darunter, ohne feste Reihenfolge. <b>Befülle die Box idealerweise jeden Abend neu, spätestens bis 9:00 Uhr,</b> und entferne dabei erledigte oder nicht mehr eingeplante Aufgaben.",
   "mytask.rules.freedom": "Alles andere — zusätzliche Tags, eigene Ansichten, weitere Felder — bleibt dir freigestellt.",
   "mytask.rules.5.h": "EE bei delegierten Aufgaben",
   "mytask.rules.5.p": "Hast du die Aufgabe an jemanden delegiert und hältst sie hier nur nach, gehört immer ein <b>EE — Erwartetes Ergebnis</b> ins Description-Feld. So ist für dich beim nächsten Blick sofort klar, woran du misst, ob die Person fertig ist — nicht nur, dass irgendwas zurückkommen soll.",
@@ -3698,12 +3699,13 @@ const I18N = {
   "rules.routine.am.label": "☀️ MORGENS",
   "rules.routine.am1": "Inbox durchgehen: neue Erwähnungen, Zuweisungen und Rückfragen",
   "rules.routine.am2": "Mini Tasks direkt erledigen und als erledigt markieren",
+  "rules.routine.am4": "Spätestens bis 9:00 Uhr: Tagesplan fertigstellen — Neues vom Abend und aus der Nacht einarbeiten",
   "rules.routine.am3": "Today's Worklist und Prioritätenbox prüfen — dann in dieser Reihenfolge abarbeiten",
   "rules.routine.pm.label": "🌙 ABENDS",
   "rules.routine.pm1": "Inbox auf null — was noch nicht klärbar ist, pausieren",
   "rules.routine.pm2": "Alle Rückfragen beantworten, bevor sie älter als 24 Stunden werden",
   "rules.routine.pm3": "Status der eigenen Karten aktualisieren (in progress, blocked, done)",
-  "rules.routine.pm4": "Den nächsten Tag planen (10 Minuten): Today's Worklist für morgen setzen, maximal ca. 10 Aufgaben",
+  "rules.routine.pm4": "Idealerweise bis zum Ende des Arbeitstags: Erledigtes auf DONE setzen und den nächsten Tag planen (10 Minuten) — Today's Worklist für morgen setzen, maximal ca. 10 Aufgaben",
   "rules.routine.pm5": "Prioritätenbox neu befüllen: Top 3 auf Platz 1–3, der Rest darunter — Erledigtes und nicht mehr Eingeplantes entfernen",
   "rules.routine.note": "Mit eingeschränktem Account ohne MyTask Board? Dann entsteht der Tagesplan im Daily Stand-up des Team Task Boards.",
   "rules.status.h3": "Die Status — in jedem Board gleich",
@@ -4234,7 +4236,7 @@ const I18N = {
   "field.subtasks": "Subtasks",
   "field.titel": "Title",
   "footer.line": "ClickUp Board Guide · internal reference · description only, not a ClickUp control tool",
-  "footer.version": "Version 1.02 · Last updated: December 23, 2026",
+  "footer.version": "Version 1.03 · Last updated: December 25, 2026",
   "inout.no": "✕ DOESN'T BELONG HERE",
   "inout.yes": "✓ BELONGS HERE",
   "mytask.01.ex": "\"Get contract from X signed\"",
@@ -4289,9 +4291,9 @@ const I18N = {
   "mytask.rules.2.h": "Weekly prioritization",
   "mytask.rules.2.p": "Once a week, decide from the full list what's due this week — set the \"📆 >>> PRIO PLAN<<<\" field to \"This Week\".",
   "mytask.rules.3.h": "Daily prioritization",
-  "mytask.rules.3.p": "Ideally the evening before — <b>take 10 minutes in the evening to plan the next day</b>: from that week's selection, decide what's up for the next day — set PRIO PLAN to \"Today's Worklist\". <b>Max. ~10 tasks</b> — otherwise \"Today\" itself turns back into a dumping ground instead of real daily planning.",
+  "mytask.rules.3.p": "<b>Ideally by the end of each working day</b>, update your MyTask Board: mark completed tasks as <b>DONE</b> and add the tasks scheduled for the following day (take 10 minutes for this). The final update must be completed <b>by 9:00 a.m.</b> at the latest — your daily plan must be ready in the board by then. From that week's selection, decide what's up — set PRIO PLAN to \"Today's Worklist\". <b>Max. ~10 tasks</b> — otherwise \"Today\" itself turns back into a dumping ground instead of real daily planning.",
   "mytask.rules.4.h": "Fill the Priorities box",
-  "mytask.rules.4.p": "Move all \"Today's Worklist\" tasks into ClickUp's native Priorities box (Personal Priorities) as well. <b>At minimum, the top three positions need to be correct</b> — that's the exact order you work through them in. Put your top 3 in <b>positions 1–3</b>; the remaining tasks of the day stay below them, in no fixed order. <b>Refill the box every evening</b> and remove tasks that are done or no longer planned.",
+  "mytask.rules.4.p": "Move all \"Today's Worklist\" tasks into ClickUp's native Priorities box (Personal Priorities) as well. <b>At minimum, the top three positions need to be correct</b> — that's the exact order you work through them in. Put your top 3 in <b>positions 1–3</b>; the remaining tasks of the day stay below them, in no fixed order. <b>Refill the box ideally every evening, by 9:00 a.m. at the latest,</b> and remove tasks that are done or no longer planned.",
   "mytask.rules.freedom": "Everything else — extra tags, your own views, additional fields — is entirely up to you.",
   "mytask.rules.5.h": "Expected outcome for delegated tasks",
   "mytask.rules.5.p": "If you delegated the task to someone and are only tracking it here, the description field always needs an <b>Expected Outcome (EE)</b>. That way, next time you check, it's immediately clear what you're measuring \"done\" against — not just that something should come back.",
@@ -4405,12 +4407,13 @@ const I18N = {
   "rules.routine.am.label": "☀️ MORNING",
   "rules.routine.am1": "Go through the Inbox: new mentions, assignments and questions",
   "rules.routine.am2": "Do mini tasks right away and mark them resolved",
+  "rules.routine.am4": "By 9:00 a.m. at the latest: finalize your daily plan — work in anything that came in during the evening and night",
   "rules.routine.am3": "Check Today's Worklist and the priority box — then work through them in that order",
   "rules.routine.pm.label": "🌙 EVENING",
   "rules.routine.pm1": "Inbox to zero — snooze anything that can't be resolved yet",
   "rules.routine.pm2": "Answer every question before it gets older than 24 hours",
   "rules.routine.pm3": "Update the status of your own cards (in progress, blocked, done)",
-  "rules.routine.pm4": "Plan the next day (10 minutes): set Today's Worklist for tomorrow, about 10 tasks max",
+  "rules.routine.pm4": "Ideally by the end of the working day: mark completed tasks as DONE and plan the next day (10 minutes) — set Today's Worklist for tomorrow, about 10 tasks max",
   "rules.routine.pm5": "Refill the priority box: top 3 in positions 1–3, the rest below — remove anything done or no longer planned",
   "rules.routine.note": "Restricted account without a MyTask Board? Then the day's plan is set in the Team Task Board's daily stand-up.",
   "rules.status.h3": "Statuses — the same in every board",
